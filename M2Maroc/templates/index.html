@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block content %}
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Accueil - Estimation Immobilière Maroc</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #ddebeaff;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x500/?real-estate,morocco') no-repeat center center;
+      background-size: cover;
+      padding: 100px 20px;
+      color: black;
+      text-align: center;
+    }
+    .section-images img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div class="hero">
+      <h1>Bienvenue sur Estimation Immobilière Maroc</h1>
+      <p>Estimez gratuitement la valeur de votre bien immobilier</p>
+      <a href="{% url 'estimer_bien' %}" class="btn btn-warning btn-lg mt-3">Estimer un Bien</a>
+    </div>
+
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Types de biens que vous pouvez estimer</h2>
+      <div class="row g-4 section-images">
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <img src="{% static 'images/appart.jpg' %}" alt="Appartement">
+            <div class="card-body">
+              <h5 class="card-title">Appartement</h5>
+              <p class="card-text">Estimez la valeur de votre appartement en fonction de la surface, du nombre de chambres, nombre de pièces et plus encore.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <img src="{% static 'images/villa.jpg' %}" alt="Villa">
+            <div class="card-body">
+              <h5 class="card-title">Villa</h5>
+              <p class="card-text">Estimez une villa selon son emplacement, ses équipements et sa superficie.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+</body>
+</html>
+{% endblock %}

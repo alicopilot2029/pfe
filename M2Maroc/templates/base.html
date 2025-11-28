@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Estimation Immobilière{% endblock %}</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  {% block extra_css %}
+  
+<style>
+  .page-title {
+    text-align: center;
+    margin: 30px 0;
+    font-weight: bold;
+    color: #333;
+  }
+  .form-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  }
+  .form-section {
+    margin-top: 30px;
+  }
+  .form-section-title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #0056b3;
+  }
+  .form-group {
+    margin-bottom: 15px;
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .checkbox-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+  }
+  .checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+</style>
+{% endblock %}
+
+</head>
+
+<body>
+  <!-- Barre de navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="{% url 'index' %}">🏠 Estimation Immobilière</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'estimer_bien' %}">Estimer un Bien</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'liste_estimations' %}">Estimations</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'statistiques' %}">Statistiques</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'inscription' %}">Inscription</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Connexion</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+{% if user.is_authenticated %}
+  <div class="bg-light text-center py-2 small text-muted">
+    ✅ Connecté en tant que <strong>{{ user.username }}</strong>
+    {% if user.is_superuser %}
+      (Administrateur)
+    {% elif user.is_staff %}
+      (Personnel)
+    {% else %}
+      (Utilisateur)
+    {% endif %}
+    |
+    <a href="{% url 'logout' %}" class="btn btn-sm btn-outline-danger ms-2">Déconnexion</a>
+  </div>
+{% endif %}
+  <!-- Contenu principal -->
+  <main class="py-4">
+    {% block content %}
+    <!-- Le contenu spécifique à chaque page sera injecté ici -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #ddebeaff;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x500/?real-estate,morocco') no-repeat center center;
+      background-size: cover;
+      padding: 100px 20px;
+      color: black;
+      text-align: center;
+    }
+    .section-images img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+  </style>
+    {% endblock %}
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 Estimation Immobilière - Tous droits réservés.
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  {% block script %}{% endblock %}
+</body>
+</html>

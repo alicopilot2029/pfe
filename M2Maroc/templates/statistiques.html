@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<main class="container">
+  <h1 class="page-title">📊 Statistiques des estimations</h1>
+
+  <!-- Prix moyen par ville -->
+  <h3>Prix moyen estimé par ville</h3>
+  <canvas id="chartPrix" width="800" height="400"></canvas>
+
+  <!-- Nombre d’estimations par ville -->
+  <h3 class="mt-5">Nombre d’estimations par ville</h3>
+  <canvas id="chartNb" width="800" height="400"></canvas>
+
+  <!-- Superficie moyenne par ville -->
+  <h3 class="mt-5">Superficie moyenne par ville</h3>
+  <canvas id="chartSuperficie" width="800" height="400"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // Prix moyen par ville
+    new Chart(document.getElementById('chartPrix'), {
+      type: 'bar',
+      data: {
+        labels: {{ villes|safe }},
+        datasets: [{
+          label: 'Prix moyen (DH)',
+          data: {{ moyennes|safe }},
+          backgroundColor: 'rgba(29, 197, 24, 0.6)',
+        }]
+      }
+    });
+
+    // Nombre d’estimations par ville
+    new Chart(document.getElementById('chartNb'), {
+      type: 'bar',
+      data: {
+        labels: {{ villes|safe }},
+        datasets: [{
+          label: 'Nombre d’estimations',
+          data: {{ nb_estimations|safe }},
+          backgroundColor: 'rgba(54, 162, 235, 0.6)',
+        }]
+      }
+    });
+
+    // Superficie moyenne par ville
+    new Chart(document.getElementById('chartSuperficie'), {
+      type: 'bar',
+      data: {
+        labels: {{ villes|safe }},
+        datasets: [{
+          label: 'Superficie moyenne (m²)',
+          data: {{ superficies_moy|safe }},
+          backgroundColor: 'rgba(255, 161, 99, 0.8)',
+           }]
+      }
+    });
+
+
+  </script>
+</main>
+
+{% endblock %}

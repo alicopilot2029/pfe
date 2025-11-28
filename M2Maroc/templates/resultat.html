@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+  <title>Résultat Estimation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      padding: 20px;
+      text-align: center;
+     }
+    container {
+      max-width: 600px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .info {
+      margin-top: 20px;
+    }
+    .info p {
+      margin: 16px 10;
+      font-size: 24px;
+    }
+    .price {
+      font-size: 22px;
+      color: green;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+
+  <main>
+    <div class="container">
+      <h1>Résultat de l'Estimation</h1>
+      <div class="info">
+        <p><strong>Type de bien :</strong> {{ type }}</p>
+        <p><strong>Ville :</strong> {{ ville }}</p>
+        <p><strong>Superficie :</strong> {{ superficie }} m²</p>
+        <p><strong>Chambres :</strong> {{ chambres }}</p>
+        <p><strong>Nombre de pièces :</strong> {{ sdb }}</p>
+        <p><strong>Garage :</strong> {{ garage }}</p>
+        <p><strong>Ascenseur :</strong> {{ ascenseur }}</p>
+        <p><strong>Piscine :</strong> {{ piscine }}</p>
+        <p><strong>Terrasse :</strong> {{ terrasse }}</p>
+        </div>
+      <div class="price">
+        💰 Prix estimé : {{ prediction }} DH
+      </div>
+      <a href="{% url 'estimer_bien' %}" class="btn btn-primary">Faire une nouvelle estimation </a>
+      <a href="{% url 'liste_estimations' %}" class="btn btn-secondary">📋 Voir les estimations enregistrées</a>
+
+    </div>
+  </main>
+  {% endblock %}
+

@@ -1,0 +1,158 @@
+{% extends 'base.html' %}
+{% block content %}
+<main class="container">
+  <h1 class="page-title">Estimation de votre bien immobilier</h1>
+
+  <div class="form-container">
+    <form id="estimation-form" method="post" action="{% url 'estimer_bien' %}">
+      {% csrf_token %}
+      
+
+      <!-- Informations de base -->
+      <div class="form-section">
+        <h2 class="form-section-title"><i class="fas fa-info-circle"></i> Informations de base</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="type">Type de bien *</label>
+            <select id="type" name="type" class="form-control" required>
+              <option value="">Sélectionnez...</option>
+              <option value="0">Appartement</option>
+              <option value="1">Villa</option>
+            </select>
+            
+             <div class="form-group">
+            <label for="ville">Ville *</label>
+            <select id="ville" name="ville" class="form-control" required>
+                  <option value="">Sélectionnez ..</option>
+                  <option value="agadir">Agadir</option>
+                  <option value="alhoceima">Al Hoceima</option>
+                  <option value="benguerir">BenGuerir</option>
+                  <option value="benimellal">Beni Mellal</option>
+                  <option value="benslimane">Benslimane</option>
+                  <option value="bouskoura">Bouskoura</option>
+                  <option value="bouznika">Bouznika</option>
+                  <option value="casablanca">Casablanca</option>
+                  <option value="eljadida">El Jadida</option>
+                  <option value="errachidia">Errachidia</option>
+                  <option value="fes">Fès</option>
+                  <option value="kenitra">Kénitra</option>
+                  <option value="khouribga">Khouribga</option>
+                  <option value="marrakech">Marrakech</option>
+                  <option value="mohammedia">Mohammedia</option>
+                  <option value="nador">Nador</option>
+                  <option value="oualidia">Oualidia</option>
+                  <option value="oujda">Oujda</option>
+                  <option value="rabat">Rabat</option>
+                  <option value="sale">Salé</option>
+                  <option value="settat">Settat</option>
+                  <option value="skhirat">Skhirat</option>
+                  <option value="tanger">Tanger</option>
+                  <option value="temara">Temara</option>
+                  <option value="tetouan">Tétouan</option>
+                  <option value="zemamra">Zemamra</option>
+                </select>
+
+            </div>
+            
+            
+          <div class="form-group">
+            <label for="quartier">Quartier *</label>
+            <input type="text" id="quartier" name="quartier" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label for="superficie">Superficie (en m²) *</label>
+            <input type="number" id="superficie" name="superficie" class="form-control" required>
+          </div>
+        </div>
+      </div>
+
+      <!-- Caractéristiques techniques -->
+      <div class="form-section">
+        <h2 class="form-section-title"><i class="fas fa-ruler-combined"></i> Caractéristiques techniques</h2>
+        <div class="form-group">
+          <label for="sdb">Nombre de pièces *</label>
+          <input type="number" id="sdb" name="sdb" class="form-control" min="1" step="1" required>
+        </div>
+        <div class="form-group">
+          <label for="chambres">Nombre de chambres *</label>
+          <input type="number" id="chambres" name="chambres" class="form-control" min="1" step="1" required>
+        </div>
+      </div>
+
+      <!-- Équipements -->
+      <div class="form-section">
+          <h2 class="form-section-title">
+            <i class="fas fa-check-circle"></i>
+            Équipements et commodités
+          </h2>
+          <div class="checkbox-container">
+            <div class="checkbox-item">
+              <input type="checkbox" id="ascenseur" name="ascenseur">
+              <label for="ascenseur">Ascenseur</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="parking" name="parking">
+              <label for="parking">Parking</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="climatisation" name="climatisation">
+              <label for="climatisation">Climatisation</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="chauffage" name="chauffage">
+              <label for="chauffage">Chauffage</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="jardin" name="jardin">
+              <label for="jardin">Jardin</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="piscine" name="piscine">
+              <label for="piscine">Piscine</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="terrasse" name="terrasse">
+              <label for="terrasse">Terrasse</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="garage" name="garage">
+              <label for="garage">Garage</label>
+            </div>
+          </div>
+        </div>
+      <!-- État du bien -->
+      <div class="form-section">
+        <h2 class="form-section-title"><i class="fas fa-calendar-alt"></i> État du bien</h2>
+        <div class="form-group">
+          <label for="etat">État du bien</label>
+          <select id="etat" name="etat" class="form-control" required>
+            <option value="">Sélectionnez...</option>
+            <option value="neuf">Neuf</option>
+            <option value="excellent">Excellent</option>
+            <option value="bon">Bon</option>
+            <option value="moyen">Moyen</option>
+            <option value="arenover">À rénover</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="annee-construction">Année de construction</label>
+          <input type="number" id="annee-construction" name="annee_construction" class="form-control" min="1900" max="2025">
+        </div>
+      </div>
+
+      <!-- Description -->
+      <div class="form-group">
+        <label for="description">Description supplémentaire</label>
+        <textarea id="description" name="description" class="form-control" rows="4" placeholder="Décrivez votre bien en quelques mots..."></textarea>
+      </div>
+
+      <!-- Bouton -->
+      <button type="submit" class="btn btn-block" style="background: linear-gradient(90deg, #007bff 0%, #00c6ff 100%); color: #fff; font-weight: bold; border: none; border-radius: 1000px; font-size: 1.2rem; box-shadow: 0 4px 12px rgba(0,123,255,0.15); transition: background 0.s;">
+        <i class="fas fa-calculator"></i> Estimer mon bien
+      </button>
+    </form>
+  </div>
+</main>
+{% endblock %}

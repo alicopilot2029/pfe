@@ -1,0 +1,901 @@
+type;titre;quartier;ville;superficie;chambres;sdb;garage;ascenseur;piscine;terrasse;prix
+villa;18M Avenue : Villas isolees a vendre a Rabat Menzeh;El Menzeh;ElMenzeh;93;0;0;0;0;0;0;7900000
+villa;18M Avenue : Villas isolees a vendre a Rabat Menzeh;El Menzeh;ElMenzeh;1297;0;0;1;0;0;0;7900000
+villa;18M Avenue : Villas isolees a  vendre a  Rabat Menzeh;Roches Noires;Casablanca;94;3;2;0;0;0;0;7900000
+villa;18M Avenue : Villas isolees a  vendre a  Rabat Menzeh;Roches Noires;Casablanca;94;3;2;1;0;0;0;7900000
+appartement;Ahl Loghlam - Moyen standing-Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;93;0;0;0;0;0;0;521996
+appartement;Ahl Loghlam - Moyen standing-Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;74;0;0;0;0;0;0;656022
+villa;Ahl Loghlam - Moyen standing-Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;1297;0;0;1;0;0;0;18001063
+appartement;Ahl Loghlam - Moyen standing-Tit Mellil;Roches Noires;Casablanca;94;3;2;1;0;0;0;663076
+appartement;Ahl Loghlam - Moyen standing-Tit Mellil;Roches Noires;Casablanca;94;3;2;0;0;0;0;663076
+appartement;Al Baraka;Roches Noires;Casablanca;94;3;2;0;0;0;0;810000
+appartement;Al Baraka;Roches Noires;Casablanca;94;3;2;1;0;0;0;810000
+appartement;Al Baraka;Sala el Jadida;Sale;93;0;0;0;0;0;0;810000
+appartement;Al Baraka;Sala el Jadida;Sale;74;0;0;0;0;0;0;810000
+villa;Al Baraka;Sala el Jadida;Sale;260;0;0;1;0;0;0;810000
+villa;Al Baraka;Sala el Jadida;Sale;1297;0;0;1;0;0;0;810000
+villa;Al Baraka;Sala el Jadida;Sale;410;0;0;1;0;0;0;810000
+appartement;Anae Garden & Sea;Oulfa;Casablanca;93;0;0;0;0;0;0;1110000
+appartement;Anae Garden & Sea;Oulfa;Casablanca;74;0;0;0;0;0;0;1110000
+villa;Anae Garden & Sea;Oulfa;Casablanca;1297;0;0;1;0;0;0;1110000
+villa;Anae Garden & Sea;Oulfa;Casablanca;410;0;0;1;0;0;0;1110000
+appartement;Anae Garden & Sea;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1110000
+appartement;Apartement de 72m² en vente,Residence El Yassamine;Bernoussi;Casablanca;72;2;1;0;0;0;0;670000
+appartement;Apartement de 72m² en vente,Residence El Yassamine;Bernoussi;Casablanca;72;2;1;0;0;1;0;670000
+appartement;Apartement de 87m² en vente,Residence El Yassamine;Bernoussi;Casablanca;87;3;2;0;0;0;0;960000
+appartement;Appartement 2/3chambres salon jamais habiter;Gueliz;Marrakech;125;3;3;0;0;0;0;2940000
+appartement;Appartement 2/3chambres salon jamais habiter;Gueliz;Marrakech;125;3;3;0;0;0;1;2940000
+appartement;Appartement 250 m² dont 50 de terrasse, Massira;Quartier Aerodrome;ElJadida;250;2;1;0;0;0;0;4650000
+appartement;Appartement 250 m² dont 50 de terrasse,Massira;Maarif;Casablanca;250;3;3;0;0;0;0;4650000
+appartement;Appartement 250 m² dont 50 de terrasse,Massira;Maarif;Casablanca;250;3;3;0;0;0;1;4650000
+appartement;Appartement 250 m² dont 50 de terrasse,Massira;Maarif;Casablanca;250;3;3;0;0;0;1;4650000
+appartement;Appartement 3 chambres, residence avec piscine;Amerchich;Marrakech;127;3;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Belvedere;Casablanca;91;2;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Belvedere;Casablanca;91;2;2;0;0;0;1;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Californie;Casablanca;93;0;0;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Gueliz;Marrakech;77;2;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Nouaceur;Nouaceur;75;2;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Sala el Jadida;Sale;89;3;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Sala el Jadida;Sale;116;2;2;0;0;0;0;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Sala el Jadida;Sale;89;3;2;0;0;0;1;2100000
+appartement;Appartement 3 chambres, residence avec piscine;Sidi Bouzid;SidiBouzid;84;2;1;0;0;0;0;2100000
+appartement;Appartement 3 chambres,residence avec piscine;Maarif Extension;Casablanca;141;3;3;0;0;0;0;2100000
+appartement;Appartement 3 chambres,residence avec piscine;Maarif Extension;Casablanca;141;3;3;0;0;0;0;2100000
+appartement;Appartement 3chambres a Sala el Jadida. Superficie 94 m²;Sala el Jadida;Sale;94;3;2;0;0;0;0;990000
+appartement;Appartement 3chambres a Sala el Jadida. Superficie 94 m²;Sala el Jadida;Sale;94;3;2;0;0;0;0;990000
+appartement;Appartement 3chambres,salon;Gueliz;Marrakech;144;3;3;0;0;0;0;3200000
+appartement;Appartement 3chambres,salon;Gueliz;Marrakech;144;3;3;0;0;0;1;3200000
+appartement;Appartement 83m² en vente,Residence Al Badr;Al Azhar;Casablanca;83;2;2;0;0;0;0;700000
+appartement;Appartement 83m² en vente,Residence Al Badr;Al Azhar;Casablanca;83;2;2;0;0;0;0;700000
+appartement;Appartement a l'achat a Roches Noires. 3 chambres. Terrasse...;Roches Noires;Casablanca;94;3;0;0;0;0;0;1280000
+appartement;Appartement a l'achat a Roches Noires. 3 chambres. Terrasse...;Roches Noires;Casablanca;94;3;0;0;0;0;1;1280000
+appartement;Appartement a l'achat a Roches Noires.Surface totale 144 m²...;Roches Noires;Casablanca;144;4;2;0;0;0;0;1310000
+appartement;Appartement a l'achat a Roches Noires.Surface totale 144 m²...;Roches Noires;Casablanca;144;4;2;0;0;0;1;1310000
+appartement;Appartement a l'achat a Roches Noires.Surface totale 144 m²...;Roches Noires;Casablanca;144;4;2;0;0;0;1;1310000
+appartement;Appartement a vendre a Marrakech. Surface de 137 m²;Route Casablanca;Marrakech;137;2;1;0;0;0;0;1515000
+appartement;Appartement a vendre a Marrakech. Surface de 137 m²;Route Casablanca;Marrakech;137;2;1;0;0;0;0;1515000
+appartement;Appartement a vendre a martil;Martil;Martil;60;2;1;0;0;0;1;540000
+appartement;Appartement a vendre a martil;Martil;Martil;60;2;1;0;0;0;0;540000
+appartement;Appartement a vendre a Zouagha Bas. 3 chambres. Grande terra...;Zouagha Bas;Fes;99;3;3;0;0;0;0;490000
+appartement;Appartement a vendre a Zouagha Bas. 3 chambres. Grande terra...;Zouagha Bas;Fes;99;3;3;0;0;0;1;490000
+appartement;Appartement a vendre avec balcon;Centre Ville;Mohammedia;87;2;1;0;0;0;0;1174500
+appartement;Appartement a vendre avec balcon;Centre Ville;Mohammedia;87;2;1;0;0;0;0;1174500
+appartement;Appartement a  l'achat a  Gueliz. 2 chambres;Gueliz;Marrakech;46;1;1;0;0;0;0;1452500
+appartement;Appartement a  l'achat a  Gueliz. 2 chambres;Gueliz;Marrakech;46;1;1;0;0;0;0;1452500
+appartement;Appartement a  l'achat a  Gueliz. Surface totale 45 m²;Ait Melloul;AitMelloul;60;3;1;0;0;0;0;855000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Plage Oued Cherrat;Bouznika;93;0;0;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. 3 chambres. Terrasse...;Roches Noires;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. Superficie 94 m²;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires. Superficie 94 m²;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  l'achat a  Roches Noires.Surface totale 144 m²...;Alsace Lorraine;Casablanca;144;1;1;0;0;0;1;1310000
+appartement;Appartement a  l'achat a  Roches Noires.Surface totale 144 m²...;Gueliz;Marrakech;144;1;1;0;0;0;0;1310000
+appartement;Appartement a  l'achat a  Roches Noires.Surface totale 144 m²...;Gueliz;Marrakech;144;1;1;0;0;0;0;1310000
+appartement;Appartement a  l'achat a  Roches Noires.Surface totale 144 m²...;Nouaceur;Nouaceur;144;1;1;0;0;0;0;1310000
+appartement;Appartement a  l'achat a  Roches Noires.Surface totale 144 m²...;Nouaceur;Nouaceur;144;1;1;0;0;0;0;1310000
+appartement;Appartement a  l'achat en Centre. 2 belles chambres;Martil;Martil;60;2;1;0;0;0;0;680000
+appartement;Appartement a  l'achat. Superficie 140 m²;Gueliz;Marrakech;140;1;1;0;0;0;0;1491000
+appartement;Appartement a  vendre a martil;Roches Noires;Casablanca;94;3;0;0;0;0;0;540000
+appartement;Appartement a  vendre a martil;Roches Noires;Casablanca;94;3;2;0;0;0;0;540000
+appartement;Appartement a  vendre a martil;Roches Noires;Casablanca;94;3;0;0;0;0;1;540000
+appartement;Appartement a  vendre a martil;Roches Noires;Casablanca;94;3;2;1;0;0;0;540000
+appartement;Appartement a  vendre a  Haut Anza. 2 belles chambres;Roches Noires;Casablanca;94;3;0;0;0;0;0;520000
+appartement;Appartement a  Vendre a  La Gironde. 4 pieces. Avec ascenseur...;Gueliz;Marrakech;77;2;2;0;0;0;0;1400000
+appartement;Appartement a  Vendre a  La Gironde. 4 pieces. Avec ascenseur...;Gueliz;Marrakech;46;1;1;0;0;0;0;1400000
+appartement;Appartement a  Vendre a  La Gironde. 4 pieces. Avec ascenseur...;Gueliz;Marrakech;46;1;1;0;0;0;0;1400000
+appartement;Appartement a  Vendre a  La Gironde. 4 pieces. Avec ascenseur...;Selouane;Nador;113;4;2;0;0;0;0;1400000
+appartement;Appartement a  Vendre a  La Gironde. 4 pieces. Avec ascenseur...;Selouane;Nador;113;4;2;0;1;0;0;1400000
+appartement;Appartement a  vendre a  Marjane. Surface totale 73 m²;Roches Noires;Casablanca;94;3;2;1;0;0;0;663076
+appartement;Appartement a  vendre a  Marjane. Surface totale 73 m²;Roches Noires;Casablanca;94;3;2;0;0;0;0;663076
+appartement;Appartement a  vendre a  Marrakech. Surface de 137 m²;Khouribga;Khouribga;137;2;1;0;0;0;0;1515000
+appartement;Appartement a  vendre a  Marrakech. Surface de 137 m²;Khouribga;Khouribga;137;2;1;0;0;0;1;1515000
+appartement;Appartement a  vendre a  Mesnana Tanger;Al Kawtar;Bouznika;150;3;2;0;1;0;0;1155000
+appartement;Appartement a  vendre a  Mhamid. Superficie 65 m²;Maarif Extension;Casablanca;65;3;3;0;0;0;0;812695
+appartement;Appartement a  vendre a  Roches Noires. 3 chambres agreables;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  vendre a  Roches Noires. 3 chambres agreables;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement a  vendre avec balcon;Ain Diab Extension;Casablanca;109;0;0;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Ain Diab Extension;Casablanca;94;0;0;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Ain Diab Extension;Casablanca;93;0;0;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Al Kawtar;Bouznika;150;3;2;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Al Kawtar;Bouznika;150;3;2;0;1;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Belvedere;Casablanca;93;0;0;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Dar Bouazza;DarBouazza;93;0;0;0;0;0;0;1174500
+appartement;Appartement a  vendre avec balcon;Facultes (quartier des facultes);Settat;93;0;0;0;0;0;0;1174500
+appartement;Appartement confortable 72m2 Darbouazza;Dar Bouazza;DarBouazza;72;2;2;0;0;0;0;750000
+appartement;Appartement confortable 72m2 Darbouazza;Dar Bouazza;DarBouazza;72;2;2;0;0;0;1;750000
+appartement;Appartement confortable 72m2 Darbouazza;Dar Bouazza;DarBouazza;72;2;2;0;0;0;1;750000
+appartement;Appartement confortable 72m2 Darbouazza;Dar Bouazza;DarBouazza;72;2;2;0;0;0;0;750000
+appartement;Appartement confortable 72m2 Darbouazza;Hay Hassani;Casablanca;109;0;0;0;0;0;0;750000
+appartement;Appartement confortable 72m2 Darbouazza;Sala el Jadida;Sale;116;2;2;0;0;0;0;750000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Bourmana;Fes;116;3;3;0;0;0;0;1000000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Bourmana;Fes;116;3;3;0;0;0;1;1000000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Californie;Casablanca;116;2;2;0;0;0;0;1000000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Californie;Casablanca;116;2;2;0;0;0;0;1000000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Sala el Jadida;Sale;116;2;2;0;0;0;0;1000000
+appartement;Appartement de 116 m a vendre dans une residence fermee;Secteur Touristique;Agadir;116;2;2;0;0;0;0;1000000
+appartement;Appartement de 122m² en vente, Residence Al Baraka;Roches Noires;Casablanca;122;3;2;1;0;0;0;860588
+appartement;Appartement de 122m² en vente, Residence Al Baraka;Roches Noires;Casablanca;122;3;2;0;0;0;0;860588
+appartement;Appartement de 122m² en vente,Residence Al Baraka;Sala el Jadida;Sale;122;3;2;0;0;0;0;475302
+appartement;Appartement de 122m² en vente,Residence Al Baraka;Sala el Jadida;Sale;122;3;2;0;0;0;0;783606
+appartement;Appartement en vente a Ait Melloul. 3 pieces confortables. M...;Ait Melloul;AitMelloul;60;3;1;0;0;0;0;680000
+appartement;Appartement en vente a Dar Bouazza. Superficie 89 m²;Dar Bouazza;DarBouazza;89;2;2;1;0;0;0;934500
+appartement;Appartement en vente a Dar Bouazza. Superficie 89 m²;Dar Bouazza;DarBouazza;89;2;2;0;0;0;0;934500
+appartement;Appartement en vente a Zone Industrielle Oukacha. Surface to...;Roches Noires;Casablanca;94;3;0;0;0;0;0;1280000
+appartement;Appartement en vente a Zone Industrielle Oukacha. Surface to...;Roches Noires;Casablanca;94;3;0;0;0;0;1;1280000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Centre Ville;Mohammedia;87;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Centre Ville;Mohammedia;87;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Haut Anza;Agadir;53;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;La Gironde;Casablanca;103;3;2;0;0;0;1;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;La Gironde;Casablanca;103;3;2;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Marjane;Tanger;73;2;2;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Marjane;Tanger;73;2;2;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Martil;Martil;60;2;1;0;0;0;1;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Martil;Martil;60;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Mesnana;Tanger;110;3;2;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Mhamid;Marrakech;65;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Roches Noires;Casablanca;94;3;2;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Roches Noires;Casablanca;94;3;2;1;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Route Casablanca;Marrakech;137;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Ait Melloul. 3 pieces confortables. M...;Route Casablanca;Marrakech;137;2;1;0;0;0;0;680000
+appartement;Appartement en vente a  Roches Noires. 3 chambres;Roches Noires;Casablanca;94;3;2;1;0;0;0;663076
+appartement;Appartement en vente a  Roches Noires. 3 chambres;Roches Noires;Casablanca;94;3;2;0;0;0;0;663076
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Ain Sebaa;Casablanca;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Beni Yakhlef;BeniYakhlef;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Californie;Casablanca;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Californie;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Entree Sud;Benslimane;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Entree Sud;Benslimane;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Gueliz;Marrakech;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Gueliz;Marrakech;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Les princesses;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Malabata;Tanger;98;2;2;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Mesnana;Tanger;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Mesnana;Tanger;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Mesnana;Tanger;94;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Oualidia;Oualidia;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Plage Oued Cherrat;Bouznika;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Route Casablanca;Marrakech;109;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Route Casablanca;Marrakech;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Secteur Touristique;Agadir;101;3;2;0;0;0;0;1280000
+appartement;Appartement en vente a  Zone Industrielle Oukacha. Surface to...;Tit Mellil;TitMellil;93;0;0;0;0;0;0;1280000
+appartement;Appartement en vente. 4 pieces confortables. Places de parki...;Roches Noires;Casablanca;94;3;2;0;0;0;0;663076
+appartement;Appartement F4 neuf a vendre a Californie;Californie;Casablanca;100;3;0;0;0;0;0;1810000
+appartement;Appartement F4 neuf a vendre a Californie;Californie;Casablanca;100;3;0;0;0;0;0;1810000
+appartement;Appartement F4 neuf a  vendre a  Californie;Palmier;Casablanca;48;1;1;1;0;0;0;1810000
+appartement;Appartement F4 neuf a  vendre a  Californie;Palmier;Casablanca;48;1;1;0;0;0;0;1810000
+appartement;Appartement moderne a  vendre a  Gueliz;Ait Melloul;AitMelloul;60;3;1;0;0;0;0;817000
+appartement;Appartement moderne a  vendre a  Gueliz;Roches Noires;Casablanca;94;3;2;0;0;0;0;817000
+appartement;Appartement moderne a  vendre a  Gueliz;Sala el Jadida;Sale;122;3;2;0;0;0;0;817000
+appartement;Appartement moderne a  vendre a  Gueliz;Sala el Jadida;Sale;116;2;2;0;0;0;0;817000
+appartement;Appartement moderne a  vendre a  Gueliz;Sala el Jadida;Sale;122;3;2;0;0;0;0;817000
+appartement;Appartement neuf a  vendre a  Gueliz;Beni Mellal;BeniMellal;153;3;2;0;0;0;0;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Beni Mellal;Beni Mellal;153;3;2;0;0;0;0;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Les Hopitaux;Casablanca;99;3;1;0;0;0;0;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Les Hopitaux;Casablanca;99;3;1;0;0;0;1;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Mesnana;Tanger;114;3;2;0;0;0;0;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Mesnana;Tanger;114;3;2;0;0;0;0;972000
+appartement;Appartement neuf a  vendre a  Gueliz;Roches Noires;Casablanca;94;3;0;0;0;0;0;972000
+appartement;Appartement spacieux de 114m2 a vendre a Mesnana Tanger;Mesnana;Tanger;114;3;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a vendre a Mesnana Tanger;Mesnana;Tanger;114;3;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Casablanca Finance City;Casablanca;114;1;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Casablanca Finance City;Casablanca;114;1;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Gueliz;Marrakech;114;2;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Nouaceur;Nouaceur;114;1;1;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Nouaceur;Nouaceur;114;1;1;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Riviera;Casablanca;114;0;0;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Selouane;Nador;114;4;2;0;0;0;0;1311000
+appartement;Appartement spacieux de 114m2 a  vendre a  Mesnana Tanger;Selouane;Nador;114;4;2;0;1;0;0;1311000
+appartement;Appartement spacieux de 3 chambres a Jawharat Ennour;Beni Mellal;BeniMellal;153;3;2;0;0;0;0;600000
+appartement;Appartement spacieux de 3 chambres a Jawharat Ennour;Beni Mellal;BeniMellal;153;3;2;0;0;0;0;600000
+appartement;Appartement spacieux de 3 chambres a  Jawharat Ennour;Roches Noires;Casablanca;94;3;2;0;0;0;0;600000
+appartement;Appartement spacieux de 3 chambres a  Jawharat Ennour;Roches Noires;Casablanca;144;4;2;0;0;0;0;600000
+appartement;Appartement spacieux de 3 chambres a  Jawharat Ennour;Roches Noires;Casablanca;94;3;2;1;0;0;0;600000
+appartement;Appartement spacieux de 3 chambres a  Jawharat Ennour;Roches Noires;Casablanca;144;4;2;0;0;0;1;600000
+appartement;Appartement spacieux quartier des hopitaux;Ait Melloul;AitMelloul;60;3;1;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Boulevard Med 6;Marrakech;93;0;0;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Boulevard Med 6;Marrakech;130;0;0;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Centre ville;Oujda;143;3;3;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Dar Bouazza;DarBouazza;72;2;2;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Khouribga;Khouribga;72;2;1;0;0;0;1;1700000
+appartement;Appartement spacieux quartier des hopitaux;Khouribga;Khouribga;72;2;1;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Les Hopitaux;Casablanca;99;3;1;0;0;0;1;1700000
+appartement;Appartement spacieux quartier des hopitaux;Les Hopitaux;Casablanca;99;3;1;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Mghogha;Tanger;109;0;0;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Mghogha;Tanger;93;0;0;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Palmier;Casablanca;48;1;1;1;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Palmier;Casablanca;48;1;1;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Roches Noires;Casablanca;94;3;2;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Roches Noires;Casablanca;94;3;2;1;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Roustal;Sale;102;3;2;1;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Sidi Bouzid;SidiBouzid;84;2;1;0;0;0;0;1700000
+appartement;Appartement spacieux quartier des hopitaux;Tanja Balia;Tanger;93;0;0;0;0;0;0;1700000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Al Hoceima;AlHoceima;170;3;1;0;0;0;1;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Al Hoceima;AlHoceima;170;3;1;0;0;0;0;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Gueliz;Marrakech;170;1;1;0;0;0;0;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Gueliz;Marrakech;170;1;1;0;0;0;0;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Gueliz;Marrakech;170;1;1;0;0;0;0;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Khouribga;Khouribga;170;2;1;0;0;0;0;1500000
+appartement;Appartement Terrasse Vue sur Mer 170 M2;Khouribga;Khouribga;170;2;1;0;0;0;1;1500000
+appartement;Appartements a vendre de 93 m² a 130 m² de tres haut standin...;Bourmana;Fes;93;3;3;0;0;0;0;930000
+appartement;Appartements a vendre de 93 m² a 130 m² de tres haut standin...;Bourmana;Fes;93;3;3;0;0;0;1;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Californie;Casablanca;100;3;0;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Californie;Casablanca;100;3;0;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Gueliz;Marrakech;43;1;1;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Gueliz;Marrakech;43;1;1;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Roches Noires;Casablanca;94;3;0;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Roches Noires;Casablanca;94;3;2;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Roches Noires;Casablanca;94;3;0;0;0;0;1;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Ziaten;Tanger;130;3;2;0;0;0;0;930000
+appartement;Appartements a  vendre de 93 m² a 130 m² de tres haut standin...;Ziaten;Tanger;130;3;2;0;0;0;0;930000
+appartement;Appartements hauts standing avec vue sur mer;Sala el Jadida;Sale;89;3;2;0;0;0;0;2600000
+appartement;Appartements hauts standing avec vue sur mer;Sala el Jadida;Sale;89;3;2;0;0;0;1;2600000
+appartement;Beau F3 a vendre a Mesnana Tanger;Mesnana;Tanger;67;2;1;0;0;0;0;971500
+appartement;Beau F3 neuf a  vendre a  Californie;Belvedere;Casablanca;91;2;2;0;0;0;0;1890000
+appartement;Beau F3 neuf a  vendre a  Californie;Belvedere;Casablanca;91;2;2;0;0;0;1;1890000
+appartement;Beau F3 neuf a  vendre a  Californie;Les Hopitaux;Casablanca;99;3;1;0;0;0;0;1890000
+appartement;Beau F3 neuf a  vendre a  Californie;Palmier;Casablanca;48;1;1;1;0;0;0;1890000
+appartement;Beau F3 neuf a  vendre a  Californie;Palmier;Casablanca;48;1;1;0;0;0;0;1890000
+appartement;Bel Appartement 150m a Victoria Bouskoura a vendre;Victoria;Bouskoura;150;3;3;0;0;0;0;1450000
+appartement;Bel appartement a vendre a Roches Noires. 3 chambres;Roches Noires;Casablanca;94;3;2;0;0;0;0;1280000
+appartement;Bel appartement a vendre a Roches Noires. 3 chambres;Roches Noires;Casablanca;94;3;2;1;0;0;0;1280000
+appartement;Bel appartement a vendre. 3 belles chambres;Al Kawtar;Bouznika;150;3;2;0;0;0;0;1250000
+appartement;Bel appartement a vendre. 3 belles chambres;Al Kawtar;Bouznika;150;3;2;0;1;0;0;1250000
+appartement;Bel appartement a vendre. 3 chambres,traversant,belle enso...;Zenata;Zenata;106;3;2;0;0;0;0;1363000
+appartement;Bel appartement a vendre. 3 chambres,traversant,belle enso...;Zenata;Zenata;106;3;2;0;0;0;0;1363000
+appartement;Bel appartement a  vendre a  Dar Bouazza. 2 chambres;Martil;Martil;60;2;1;0;0;0;1;672000
+appartement;Bel appartement a  vendre a  Dar Bouazza. Surface de 120 m²;Bourmana;Fes;120;3;3;0;0;0;0;992000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Agdal;Marrakech;109;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Agdal;Marrakech;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Ahl Loghlam (Hay Assalam);Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Ben Guerir;BenGuerir;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Centre Ville;Mohammedia;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;El Mansouria;ElMansouria;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;43;1;1;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;83;2;2;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;83;2;2;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Hay Hassani;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Hay Hassani;Casablanca;109;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Hay Mabrouka;Settat;94;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Hay Mabrouka;Settat;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Hay salam;Settat;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Mediouna;Mediouna;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Plage Oued Cherrat;Bouznika;93;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre a  Roches Noires. 3 chambres;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;109;0;0;0;0;0;0;1280000
+appartement;Bel appartement a  vendre. 2 chambres agreables;Belvedere;Casablanca;93;0;0;0;0;0;0;1186000
+appartement;Bel appartement a  vendre. 3 belles chambres;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1250000
+appartement;Bel appartement a  vendre. 3 belles chambres;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1250000
+villa;BELLE Villa a vendre a ain diab;Ain Diab;Casablanca;600;4;3;1;0;0;0;9100000
+villa;BELLE Villa a vendre a ain diab;Ain Diab;Casablanca;600;4;3;1;0;0;0;9100000
+appartement;Belle Vue - Lots de villas;Facultes (quartier des facultes);Settat;93;0;0;0;0;0;0;335160
+villa;Belle Vue - Lots de villas;Facultes (quartier des facultes);Settat;1297;0;0;1;0;0;0;335160
+appartement;Belle Vue - Lots de villas;Roches Noires;Casablanca;94;3;2;0;0;0;0;335160
+appartement;Belle Vue - Lots de villas;Roches Noires;Casablanca;94;3;2;1;0;0;0;335160
+appartement;Bluelotus : Magnifiques villas a Ain Diab Extension;Ain Diab Extension;Casablanca;93;0;0;0;0;0;0;5400000
+appartement;Bluelotus : Magnifiques villas a Ain Diab Extension;Ain Diab Extension;Casablanca;74;0;0;0;0;0;0;5400000
+villa;Bluelotus : Magnifiques villas a Ain Diab Extension;Ain Diab Extension;Casablanca;1297;0;0;1;0;0;0;5400000
+villa;Bluelotus : Magnifiques villas a Ain Diab Extension;Ain Diab Extension;Casablanca;410;0;0;1;0;0;0;5400000
+appartement;Bluelotus : Magnifiques villas a  Ain Diab Extension;Roches Noires;Casablanca;94;3;2;0;0;0;0;5400000
+appartement;Bluelotus : Magnifiques villas a  Ain Diab Extension;Roches Noires;Casablanca;94;3;2;1;0;0;0;5400000
+appartement;Chemsi Lotissement;Dar Bouazza;DarBouazza;93;0;0;0;0;0;0;884760
+appartement;Chemsi Lotissement;Dar Bouazza;DarBouazza;74;0;0;0;0;0;0;884760
+villa;Chemsi Lotissement;Dar Bouazza;DarBouazza;260;0;0;1;0;0;0;884760
+villa;Chemsi Lotissement;Dar Bouazza;DarBouazza;1297;0;0;1;0;0;0;884760
+appartement;Chemsi Lotissement;Roches Noires;Casablanca;94;3;2;0;0;0;0;884760
+appartement;Chemsi Lotissement;Roches Noires;Casablanca;94;3;2;1;0;0;0;884760
+appartement;Chraibi Immobilier;Belvedere;Casablanca;93;0;0;0;0;0;0;1320000
+appartement;Chraibi Immobilier;Belvedere;Casablanca;74;0;0;0;0;0;0;1320000
+villa;Chraibi Immobilier;Belvedere;Casablanca;260;0;0;1;0;0;0;1320000
+villa;Chraibi Immobilier;Belvedere;Casablanca;1297;0;0;1;0;0;0;1320000
+villa;Chraibi Immobilier;Belvedere;Casablanca;139;0;0;1;0;0;0;1320000
+appartement;Chraibi Immobilier;Roches Noires;Casablanca;94;3;2;0;0;0;0;1320000
+appartement;Chraibi Immobilier;Roches Noires;Casablanca;94;3;2;1;0;0;0;1320000
+appartement;Coup de CÅ“ur. Charmant Studio a Vendre;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a Vendre;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a  Vendre;Gueliz;Marrakech;43;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a  Vendre;Gueliz;Marrakech;54;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a  Vendre;Gueliz;Marrakech;43;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a  Vendre;Gueliz;Marrakech;54;1;1;0;0;0;0;940000
+appartement;Coup de CÅ“ur. Charmant Studio a  Vendre;Roches Noires;Casablanca;94;3;2;0;0;0;0;940000
+appartement;Eden Island Appartements;Plage Oued Cherrat;Bouznika;93;0;0;0;0;0;0;2400000
+appartement;Eden Island Appartements;Plage Oued Cherrat;Bouznika;74;0;0;0;0;0;0;2400000
+villa;Eden Island Appartements;Plage Oued Cherrat;Bouznika;260;0;0;1;0;0;0;2400000
+villa;Eden Island Appartements;Plage Oued Cherrat;Bouznika;1297;0;0;1;0;0;0;2400000
+appartement;Eden Island Appartements;Roches Noires;Casablanca;94;3;2;0;0;0;0;2400000
+appartement;Eden Island Appartements;Roches Noires;Casablanca;94;3;2;1;0;0;0;2400000
+appartement;EL Gharb Center;Roches Noires;Casablanca;94;3;2;1;0;0;0;405000
+appartement;EL Gharb Center;Roches Noires;Casablanca;93;0;0;0;0;0;0;405000
+appartement;EL Gharb Center;Roches Noires;Casablanca;74;0;0;0;0;0;0;405000
+villa;EL Gharb Center;Roches Noires;Casablanca;1297;0;0;1;0;0;0;405000
+villa;EL Gharb Center;Roches Noires;Casablanca;410;0;0;1;0;0;0;405000
+appartement;elegant appartement 2 chambres a Anfa Place €“ Casablanca;Anfa;Casablanca;136;2;2;0;0;0;0;3650000
+villa;evasion marocaine, luxe a 24 km de Marrakech;Route de l'Ourika;Marrakech;380;6;7;1;0;0;0;6700000
+villa;Excellente villa en vente neuve finie de 4 chambres dans une...;Route Amizmiz;Marrakech;260;4;3;1;0;0;0;3500000
+villa;Excellente villa en vente neuve finie de 4 chambres dans une...;Route Amizmiz;Marrakech;260;4;3;1;0;0;0;3500000
+villa;Familiale, Centrale, Spacieuse, Fonctionnelle;Route de Safi;Marrakech;550;7;5;1;0;0;0;5500000
+villa;Familiale, Centrale, Spacieuse, Fonctionnelle;Route de Safi;Marrakech;550;7;5;1;0;0;0;5500000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Al Hoceima;AlHoceima;170;3;1;0;0;0;0;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Beausejour;Casablanca;74;1;1;0;0;0;0;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Beausejour;Casablanca;74;1;1;0;0;0;1;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Bouskoura Ville;Bouskoura;76;2;2;0;0;0;0;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Hermitage;Casablanca;236;4;3;0;0;0;0;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Hermitage;Casablanca;236;4;3;0;0;0;1;2900000
+appartement;Front de Mer, Airbnb Cle en main. Ghandouri Tanger;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;2900000
+appartement;Front de Mer,Airbnb Cle en main. Ghandouri Tanger;Malabata;Tanger;98;2;2;0;0;0;0;2900000
+appartement;Front de Mer,Airbnb Cle en main. Ghandouri Tanger;Malabata;Tanger;98;2;2;0;0;0;0;2900000
+appartement;Haut standing secteur touristique bld mohammed;Beausejour;Casablanca;74;1;1;0;0;0;0;2600000
+appartement;Haut standing secteur touristique bld mohammed;Beausejour;Casablanca;74;1;1;0;0;0;1;2600000
+appartement;Haut standing secteur touristique bld mohammed;Tanja Balia;Tanger;156;3;2;0;0;0;0;2600000
+appartement;Haut standing secteur touristique bld mohammed;Tanja Balia;Tanger;156;3;2;0;0;0;0;2600000
+appartement;HONEST PRESTIGE;Gueliz;Marrakech;93;0;0;0;0;0;0;1325000
+appartement;HONEST PRESTIGE;Gueliz;Marrakech;74;0;0;0;0;0;0;1325000
+villa;HONEST PRESTIGE;Gueliz;Marrakech;1297;0;0;1;0;0;0;1325000
+appartement;HONEST PRESTIGE;Roches Noires;Casablanca;94;3;2;0;0;0;0;1325000
+appartement;HONEST PRESTIGE;Roches Noires;Casablanca;94;3;2;1;0;0;0;1325000
+appartement;Icon Uban Living;Les princesses;Casablanca;93;0;0;0;0;0;0;1350000
+villa;Icon Uban Living;Les princesses;Casablanca;1297;0;0;1;0;0;0;1350000
+villa;Icon Uban Living;Les princesses;Casablanca;410;0;0;1;0;0;0;1350000
+appartement;Icon Uban Living;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1350000
+appartement;Icon Uban Living;Roches Noires;Casablanca;94;3;2;0;0;0;0;1350000
+appartement;Immeuble plateaux bureaux a vendre;Had Soualem;HadSoualem;93;0;0;0;0;0;0;19300000
+appartement;Immeuble plateaux bureaux a vendre;Had Soualem;HadSoualem;74;0;0;0;0;0;0;19300000
+villa;Immeuble plateaux bureaux a vendre;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;19300000
+villa;Immeuble plateaux bureaux a vendre;Had Soualem;HadSoualem;410;0;0;1;0;0;0;19300000
+appartement;Immeuble plateaux bureaux a  vendre;Roches Noires;Casablanca;94;3;2;0;0;0;0;772000
+appartement;Immeuble plateaux bureaux a  vendre;Roches Noires;Casablanca;94;3;2;1;0;0;0;772000
+villa;Incroyable, Moderne, belles finitions;Route de l'Ourika;Marrakech;350;4;3;1;0;0;0;5200000
+villa;Incroyable, Moderne, belles finitions;Route de l'Ourika;Marrakech;350;4;3;1;0;0;0;5200000
+appartement;Joli appartement a vendre a Mesnana Tanger;Mesnana;Tanger;89;2;1;0;0;0;0;1023500
+appartement;Joli appartement a vendre a Mesnana Tanger;Mesnana;Tanger;89;2;1;0;0;0;0;1023500
+appartement;L€™HERMITAGE Gueliz;Gueliz;Marrakech;93;0;0;0;0;0;0;817000
+appartement;L€™HERMITAGE Gueliz;Gueliz;Marrakech;74;0;0;0;0;0;0;817000
+villa;L€™HERMITAGE Gueliz;Gueliz;Marrakech;1297;0;0;1;0;0;0;817000
+appartement;L€™HERMITAGE Gueliz;Roches Noires;Casablanca;94;3;2;0;0;0;0;817000
+appartement;L€™HERMITAGE Gueliz;Roches Noires;Casablanca;94;3;2;1;0;0;0;817000
+appartement;LA COLLINE VERTE Benslimane;Entree Sud;Benslimane;93;0;0;0;0;0;0;2700000
+appartement;LA COLLINE VERTE Benslimane;Entree Sud;Benslimane;74;0;0;0;0;0;0;2700000
+villa;LA COLLINE VERTE Benslimane;Entree Sud;Benslimane;1297;0;0;1;0;0;0;2700000
+villa;LA COLLINE VERTE Benslimane;Entree Sud;Benslimane;410;0;0;1;0;0;0;2700000
+appartement;LA COLLINE VERTE Benslimane;Roches Noires;Casablanca;94;3;2;0;0;0;0;2700000
+appartement;LA COLLINE VERTE Benslimane;Roches Noires;Casablanca;94;3;2;1;0;0;0;2700000
+appartement;Le Pavillon Gueliz;Gueliz;Marrakech;93;0;0;0;0;0;0;972000
+appartement;Le Pavillon Gueliz;Gueliz;Marrakech;106;0;0;0;0;0;0;972000
+appartement;Le Pavillon Gueliz;Gueliz;Marrakech;74;0;0;0;0;0;0;972000
+villa;Le Pavillon Gueliz;Gueliz;Marrakech;260;0;0;1;0;0;0;972000
+villa;Le Pavillon Gueliz;Gueliz;Marrakech;1297;0;0;1;0;0;0;972000
+villa;Le Pavillon Gueliz;Gueliz;Marrakech;139;0;0;1;0;0;0;972000
+appartement;Le Pavillon Gueliz;Roches Noires;Casablanca;94;3;2;0;0;0;0;972000
+appartement;Le Pavillon Gueliz;Roches Noires;Casablanca;94;3;2;1;0;0;0;972000
+appartement;Le Vizir - Appartements de standing a Marrakech;Route Casablanca;Marrakech;93;0;0;0;0;0;0;1515000
+appartement;Le Vizir - Appartements de standing a Marrakech;Route Casablanca;Marrakech;74;0;0;0;0;0;0;1515000
+villa;Le Vizir - Appartements de standing a Marrakech;Route Casablanca;Marrakech;1297;0;0;1;0;0;0;1515000
+villa;Le Vizir - Appartements de standing a Marrakech;Route Casablanca;Marrakech;410;0;0;1;0;0;0;1515000
+appartement;Le Vizir - Appartements de standing a  Marrakech;Roches Noires;Casablanca;94;3;2;0;0;0;0;1515000
+appartement;Le Vizir - Appartements de standing a  Marrakech;Roches Noires;Casablanca;94;3;2;1;0;0;0;1515000
+appartement;Les Allees de Californie T2 - Dernieres opportunites a saisi...;Californie;Casablanca;93;0;0;0;0;0;0;1710000
+appartement;Les Allees de Californie T2 - Dernieres opportunites a saisi...;Californie;Casablanca;74;0;0;0;0;0;0;1710000
+villa;Les Allees de Californie T2 - Dernieres opportunites a saisi...;Californie;Casablanca;260;0;0;1;0;0;0;1710000
+villa;Les Allees de Californie T2 - Dernieres opportunites a saisi...;Californie;Casablanca;1297;0;0;1;0;0;0;1710000
+villa;Les Allees de Californie T2 - Dernieres opportunites a saisi...;Californie;Casablanca;410;0;0;1;0;0;0;1710000
+appartement;Les Allees de Californie T2 - Dernieres opportunites a  saisi...;Roches Noires;Casablanca;94;3;2;0;0;0;0;1710000
+appartement;Les Allees de Californie T2 - Dernieres opportunites a  saisi...;Roches Noires;Casablanca;94;3;2;1;0;0;0;1710000
+appartement;Les Jardins de Ain Sebaa - Locaux commerciaux;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;457600
+villa;Les Jardins de Ain Sebaa - Locaux commerciaux;Ain Sebaa;Casablanca;260;0;0;1;0;0;0;457600
+villa;Les Jardins de Ain Sebaa - Locaux commerciaux;Ain Sebaa;Casablanca;1297;0;0;1;0;0;0;457600
+appartement;Les Jardins de Ain Sebaa - Locaux commerciaux;Roches Noires;Casablanca;94;3;2;0;0;0;0;457600
+appartement;Les Jardins de Ain Sebaa - Locaux commerciaux;Roches Noires;Casablanca;94;3;2;1;0;0;0;457600
+appartement;Les Jardins de Mesnana Golf Tranche 14;Mesnana;Tanger;93;0;0;0;0;0;0;1035000
+appartement;Les Jardins de Mesnana Golf Tranche 14;Mesnana;Tanger;74;0;0;0;0;0;0;1035000
+villa;Les Jardins de Mesnana Golf Tranche 14;Mesnana;Tanger;260;0;0;1;0;0;0;1035000
+villa;Les Jardins de Mesnana Golf Tranche 14;Mesnana;Tanger;1297;0;0;1;0;0;0;1035000
+appartement;Les Jardins de Mesnana Golf Tranche 14;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1035000
+appartement;Les Jardins de Mesnana Golf Tranches 12 & 13;Mesnana;Tanger;93;0;0;0;0;0;0;1045000
+appartement;Les Jardins de Mesnana Golf Tranches 12 & 13;Mesnana;Tanger;74;0;0;0;0;0;0;1045000
+villa;Les Jardins de Mesnana Golf Tranches 12 & 13;Mesnana;Tanger;260;0;0;1;0;0;0;1045000
+villa;Les Jardins de Mesnana Golf Tranches 12 & 13;Mesnana;Tanger;1297;0;0;1;0;0;0;1045000
+villa;Les Jardins de Mesnana Golf Tranches 12 & 13;Mesnana;Tanger;410;0;0;1;0;0;0;1045000
+appartement;Les Jardins de Mesnana Golf Tranches 12 & 13;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1045000
+appartement;Les Jardins de Mesnana Golf Tranches 15 & 16;Mesnana;Tanger;93;0;0;0;0;0;0;878000
+appartement;Les Jardins de Mesnana Golf Tranches 15 & 16;Mesnana;Tanger;74;0;0;0;0;0;0;878000
+villa;Les Jardins de Mesnana Golf Tranches 15 & 16;Mesnana;Tanger;1297;0;0;1;0;0;0;878000
+villa;Les Jardins de Mesnana Golf Tranches 15 & 16;Mesnana;Tanger;139;0;0;1;0;0;0;878000
+villa;Les Jardins de Mesnana Golf Tranches 15 & 16;Mesnana;Tanger;410;0;0;1;0;0;0;878000
+appartement;Les Jardins de Mesnana Golf Tranches 15 & 16;Roches Noires;Casablanca;94;3;2;0;0;0;0;878000
+appartement;Les Jardins de Mesnana Golf Tranches 15 & 16;Roches Noires;Casablanca;94;3;2;1;0;0;0;878000
+appartement;Les Jardins de Mesnana Golf Tranches 17 & 18;Mesnana;Tanger;93;0;0;0;0;0;0;729000
+appartement;Les Jardins de Mesnana Golf Tranches 17 & 18;Mesnana;Tanger;74;0;0;0;0;0;0;729000
+villa;Les Jardins de Mesnana Golf Tranches 17 & 18;Mesnana;Tanger;260;0;0;1;0;0;0;729000
+villa;Les Jardins de Mesnana Golf Tranches 17 & 18;Mesnana;Tanger;1297;0;0;1;0;0;0;729000
+appartement;Les Jardins de Mesnana Golf Tranches 17 & 18;Roches Noires;Casablanca;94;3;2;0;0;0;0;729000
+appartement;Les Jardins de Mesnana Golf Tranches 17 & 18;Roches Noires;Casablanca;94;3;2;1;0;0;0;729000
+appartement;Les Jardins de Mesnana Golf Tranches 19 & 20;Mesnana;Tanger;93;0;0;0;0;0;0;743000
+appartement;Les Jardins de Mesnana Golf Tranches 19 & 20;Mesnana;Tanger;74;0;0;0;0;0;0;743000
+villa;Les Jardins de Mesnana Golf Tranches 19 & 20;Mesnana;Tanger;260;0;0;1;0;0;0;743000
+villa;Les Jardins de Mesnana Golf Tranches 19 & 20;Mesnana;Tanger;1297;0;0;1;0;0;0;743000
+villa;Les Jardins de Mesnana Golf Tranches 19 & 20;Mesnana;Tanger;139;0;0;1;0;0;0;743000
+appartement;Les Jardins de Mesnana Golf Tranches 19 & 20;Roches Noires;Casablanca;94;3;2;0;0;0;0;743000
+appartement;Les Jardins de Mesnana Golf Tranches 19 & 20;Roches Noires;Casablanca;94;3;2;1;0;0;0;743000
+appartement;Lila Homes;Californie;Casablanca;93;0;0;0;0;0;0;1685000
+appartement;Lila Homes;Californie;Casablanca;74;0;0;0;0;0;0;1685000
+villa;Lila Homes;Californie;Casablanca;260;0;0;1;0;0;0;1685000
+villa;Lila Homes;Californie;Casablanca;1297;0;0;1;0;0;0;1685000
+appartement;Lila Homes;Roches Noires;Casablanca;94;3;2;0;0;0;0;1685000
+appartement;Lila Homes;Roches Noires;Casablanca;94;3;2;1;0;0;0;1685000
+appartement;Lotissement Al Badr - Lots de terrain R+4;Beni Yakhlef;BeniYakhlef;93;0;0;0;0;0;0;697500
+appartement;Lotissement Al Badr - Lots de terrain R+4;Beni Yakhlef;BeniYakhlef;74;0;0;0;0;0;0;697500
+villa;Lotissement Al Badr - Lots de terrain R+4;Beni Yakhlef;BeniYakhlef;1297;0;0;1;0;0;0;697500
+appartement;Lotissement Al Badr - Lots de terrain R+4;Roches Noires;Casablanca;94;3;2;0;0;0;0;697500
+appartement;Lotissement Al Badr - Lots de terrain R+4;Roches Noires;Casablanca;94;3;2;1;0;0;0;697500
+appartement;Lotissement Allaymoune Tranches 2 & 3;Roches Noires;Casablanca;94;3;2;0;0;0;0;1875000
+appartement;Lotissement Allaymoune Tranches 2 & 3;Roches Noires;Casablanca;94;3;2;1;0;0;0;1875000
+appartement;Lotissement Allaymoune Tranches 2 & 3;Tit Mellil;TitMellil;93;0;0;0;0;0;0;1875000
+appartement;Lotissement Allaymoune Tranches 2 & 3;Tit Mellil;TitMellil;74;0;0;0;0;0;0;1875000
+villa;Lotissement Allaymoune Tranches 2 & 3;Tit Mellil;TitMellil;260;0;0;1;0;0;0;1875000
+villa;Lotissement Allaymoune Tranches 2 & 3;Tit Mellil;TitMellil;1297;0;0;1;0;0;0;1875000
+appartement;Lotissement Amal Littoral - Lots de terrain R+2;Oualidia;Oualidia;93;0;0;0;0;0;0;395000
+appartement;Lotissement Amal Littoral - Lots de terrain R+2;Oualidia;Oualidia;74;0;0;0;0;0;0;395000
+villa;Lotissement Amal Littoral - Lots de terrain R+2;Oualidia;Oualidia;1297;0;0;1;0;0;0;395000
+villa;Lotissement Amal Littoral - Lots de terrain R+2;Oualidia;Oualidia;410;0;0;1;0;0;0;395000
+appartement;Lotissement Amal Littoral - Lots de terrain R+2;Roches Noires;Casablanca;94;3;2;0;0;0;0;395000
+appartement;Lotissement Amal Littoral - Lots de terrain R+2;Roches Noires;Casablanca;94;3;2;1;0;0;0;395000
+appartement;Lotissement Cherrat Villas - Lots de villas;Plage Oued Cherrat;Bouznika;93;0;0;0;0;0;0;1029000
+appartement;Lotissement Cherrat Villas - Lots de villas;Plage Oued Cherrat;Bouznika;74;0;0;0;0;0;0;1029000
+appartement;Lotissement Cherrat Villas - Lots de villas;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1029000
+appartement;Lotissement Indimaj - Lots de terrain R+4;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1332000
+appartement;Lotissement Indimaj - Lots de terrain R+4;Had Soualem;HadSoualem;74;0;0;0;0;0;0;1332000
+villa;Lotissement Indimaj - Lots de terrain R+4;Had Soualem;HadSoualem;260;0;0;1;0;0;0;1332000
+villa;Lotissement Indimaj - Lots de terrain R+4;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;1332000
+villa;Lotissement Indimaj - Lots de terrain R+4;Had Soualem;HadSoualem;410;0;0;1;0;0;0;1332000
+appartement;Lotissement Indimaj - Lots de terrain R+4;Roches Noires;Casablanca;94;3;2;0;0;0;0;1332000
+appartement;Lotissement Indimaj - Lots de terrain R+4;Roches Noires;Casablanca;94;3;2;1;0;0;0;1332000
+villa;Lotissement Jnane El Kheir 1, 2 et 3 a Benguerir;Ben Guerir;BenGuerir;1297;0;0;1;0;0;0;175000
+appartement;Lotissement Jnane El Kheir 1, 2 et 3 a  Benguerir;Roches Noires;Casablanca;94;3;2;1;0;0;0;175000
+appartement;Lotissement Jnane El Kheir 1,2 et 3 a Benguerir;Ben Guerir;BenGuerir;93;0;0;0;0;0;0;175000
+appartement;Lotissement Jnane El Kheir 1,2 et 3 a Benguerir;Ben Guerir;BenGuerir;74;0;0;0;0;0;0;175000
+appartement;Lotissement Le Cedre - Lots de villas;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1114200
+appartement;Lotissement Le Cedre - Lots de villas;Had Soualem;HadSoualem;74;0;0;0;0;0;0;1114200
+villa;Lotissement Le Cedre - Lots de villas;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;1114200
+appartement;Lotissement Le Cedre - Lots de villas;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1114200
+appartement;Lotissement Les Tulipes - Lots de villas;Had Soualem;HadSoualem;93;0;0;0;0;0;0;540000
+appartement;Lotissement Les Tulipes - Lots de villas;Had Soualem;HadSoualem;74;0;0;0;0;0;0;540000
+villa;Lotissement Les Tulipes - Lots de villas;Had Soualem;HadSoualem;260;0;0;1;0;0;0;540000
+villa;Lotissement Les Tulipes - Lots de villas;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;540000
+appartement;Lotissement Les Tulipes - Lots de villas;Roches Noires;Casablanca;94;3;2;0;0;0;0;540000
+appartement;Lotissement Les Tulipes - Lots de villas;Roches Noires;Casablanca;94;3;2;1;0;0;0;540000
+appartement;Lotissement Mejjatia Tranche 2 - Lots de terrain;Mediouna;Mediouna;93;0;0;0;0;0;0;630000
+villa;Lotissement Mejjatia Tranche 2 - Lots de terrain;Mediouna;Mediouna;260;0;0;1;0;0;0;630000
+villa;Lotissement Mejjatia Tranche 2 - Lots de terrain;Mediouna;Mediouna;1297;0;0;1;0;0;0;630000
+villa;Lotissement Mejjatia Tranche 2 - Lots de terrain;Mediouna;Mediouna;139;0;0;1;0;0;0;630000
+villa;Lotissement Mejjatia Tranche 2 - Lots de terrain;Mediouna;Mediouna;410;0;0;1;0;0;0;630000
+appartement;Lotissement Mejjatia Tranche 2 - Lots de terrain;Roches Noires;Casablanca;94;3;2;0;0;0;0;630000
+appartement;Lotissement Mejjatia Tranche 2 - Lots de terrain;Roches Noires;Casablanca;94;3;2;1;0;0;0;630000
+appartement;Lotissement Miftah El Kheir Settat R+3 a R+5;Hay salam;Settat;93;0;0;0;0;0;0;528000
+appartement;Lotissement Miftah El Kheir Settat R+3 a R+5;Hay salam;Settat;74;0;0;0;0;0;0;528000
+villa;Lotissement Miftah El Kheir Settat R+3 a R+5;Hay salam;Settat;1297;0;0;1;0;0;0;528000
+villa;Lotissement Miftah El Kheir Settat R+3 a R+5;Hay salam;Settat;410;0;0;1;0;0;0;528000
+appartement;Lotissement Miftah El Kheir Settat R+3 a  R+5;Roches Noires;Casablanca;94;3;2;0;0;0;0;528000
+appartement;Lotissement Miftah El Kheir Settat R+3 a  R+5;Roches Noires;Casablanca;94;3;2;1;0;0;0;528000
+appartement;Lotissement Riad Al Omrane - Lots de terrain;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1125000
+appartement;Lotissement Riad Al Omrane - Lots de terrain;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;93;0;0;0;0;0;0;1125000
+appartement;Lotissement Riad Al Omrane - Lots de terrain;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;74;0;0;0;0;0;0;1125000
+villa;Lotissement Riad Al Omrane - Lots de terrain;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;1297;0;0;1;0;0;0;1125000
+villa;Lotissement Riad Al Omrane - Lots de terrain;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;139;0;0;1;0;0;0;1125000
+appartement;Lots de terrain pour villas Shems Al Madina Marrakech;Agdal;Marrakech;93;0;0;0;0;0;0;412500
+appartement;Lots de terrain pour villas Shems Al Madina Marrakech;Agdal;Marrakech;74;0;0;0;0;0;0;412500
+villa;Lots de terrain pour villas Shems Al Madina Marrakech;Agdal;Marrakech;1297;0;0;1;0;0;0;412500
+appartement;Lots de terrain pour villas Shems Al Madina Marrakech;Roches Noires;Casablanca;94;3;2;0;0;0;0;412500
+appartement;Lots de terrain pour villas Shems Al Madina Marrakech;Roches Noires;Casablanca;94;3;2;1;0;0;0;412500
+appartement;Lots de terrain R+2 Shems Al Madina Marrakech;Agdal;Marrakech;93;0;0;0;0;0;0;399000
+villa;Lots de terrain R+2 Shems Al Madina Marrakech;Agdal;Marrakech;260;0;0;1;0;0;0;399000
+villa;Lots de terrain R+2 Shems Al Madina Marrakech;Agdal;Marrakech;1297;0;0;1;0;0;0;399000
+appartement;Lots de terrain R+2 Shems Al Madina Marrakech;Roches Noires;Casablanca;94;3;2;0;0;0;0;399000
+appartement;Lots de terrain R+2 Shems Al Madina Marrakech;Roches Noires;Casablanca;94;3;2;1;0;0;0;399000
+appartement;Lots de terrain R+3 a Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;93;0;0;0;0;0;0;1300000
+appartement;Lots de terrain R+3 a Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;74;0;0;0;0;0;0;1300000
+villa;Lots de terrain R+3 a Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;260;0;0;1;0;0;0;1300000
+villa;Lots de terrain R+3 a Tit Mellil;Ahl Loghlam (Hay Assalam);Casablanca;1297;0;0;1;0;0;0;1300000
+appartement;Lots de terrain R+3 a  Tit Mellil;Roches Noires;Casablanca;94;3;2;0;0;0;0;1300000
+appartement;Lots de terrain R+3 a  Tit Mellil;Roches Noires;Casablanca;94;3;2;1;0;0;0;1300000
+appartement;Luxueux studio a vendre MEUBLE a la Ferme Bretonne;Ferme Bretonne (Hay Arraha);Casablanca;60;1;1;0;0;0;1;1420000
+appartement;Luxueux studio a vendre MEUBLE a la Ferme Bretonne;Ferme Bretonne (Hay Arraha);Casablanca;60;1;1;0;0;0;0;1420000
+villa;Maison de haut standing a vendre a Route de Tahanaout. 3 bel...;Route de Tahanaout;Marrakech;300;3;4;1;0;0;0;3900000
+villa;Maison de haut standing a vendre a Route de Tahanaout. 3 bel...;Route de Tahanaout;Marrakech;300;3;4;1;0;0;0;3900000
+villa;Maison de luxe a vendre a Plage rose maree. Superficie 417 m...;Plage rose maree;Skhirat;417;4;4;1;0;0;0;1849395
+villa;Maison de luxe a vendre a Plage rose maree. Superficie 417 m...;Plage rose maree;Skhirat;417;4;4;1;0;0;0;1849395
+villa;Maison de luxe a vendre a Route de l'Ourika. 3 chambres. M...;Route de l'Ourika;Marrakech;800;3;2;1;0;0;0;3500000
+villa;Maison de luxe a vendre a Route de l'Ourika. 3 chambres. M...;Route de l'Ourika;Marrakech;800;3;2;1;0;0;0;3500000
+villa;Maison de luxe a vendre a Route de l'Ourika. 5 belles chambr...;Route de l'Ourika;Marrakech;920;5;6;1;0;0;0;9750000
+villa;Maison de luxe a vendre a Route de l'Ourika. 5 belles chambr...;Route de l'Ourika;Marrakech;920;5;6;1;0;0;0;9750000
+villa;Maison de plein pied;Ville Verte;Bouskoura;479;3;4;1;0;0;0;8200000
+villa;Maison de plein pied;Ville Verte;Bouskoura;479;3;4;1;0;0;0;8200000
+villa;Maison style colonial epoque Tanger International;Rmilat;Tanger;514;5;5;1;0;0;0;24000000
+appartement;Mansouria Hills - Appartements de standing;El Mansouria;ElMansouria;93;0;0;0;0;0;0;760000
+appartement;Mansouria Hills - Appartements de standing;El Mansouria;ElMansouria;74;0;0;0;0;0;0;760000
+villa;Mansouria Hills - Appartements de standing;El Mansouria;ElMansouria;260;0;0;1;0;0;0;760000
+villa;Mansouria Hills - Appartements de standing;El Mansouria;ElMansouria;1297;0;0;1;0;0;0;760000
+villa;Mansouria Hills - Appartements de standing;El Mansouria;ElMansouria;139;0;0;1;0;0;0;760000
+appartement;Mansouria Hills - Appartements de standing;Roches Noires;Casablanca;94;3;2;0;0;0;0;760000
+appartement;Mansouria Hills - Appartements de standing;Roches Noires;Casablanca;94;3;2;1;0;0;0;760000
+appartement;Missimi Living - Locaux commerciaux;Centre ville;Oujda;143;3;3;0;0;0;0;1700000
+appartement;Missimi Living - Locaux commerciaux;Hay Hassani;Casablanca;93;0;0;0;0;0;0;1700000
+appartement;Missimi Living - Locaux commerciaux;Hay Hassani;Casablanca;74;0;0;0;0;0;0;1700000
+villa;Missimi Living - Locaux commerciaux;Hay Hassani;Casablanca;1297;0;0;1;0;0;0;1700000
+villa;Missimi Living - Locaux commerciaux;Hay Hassani;Casablanca;139;0;0;1;0;0;0;1700000
+appartement;Missimi Living - Locaux commerciaux;Roches Noires;Casablanca;94;3;2;0;0;0;0;1700000
+appartement;Missimi Living - Locaux commerciaux;Roches Noires;Casablanca;94;3;2;1;0;0;0;1700000
+appartement;Missimi Living : Appartements de standing;Hay Hassani;Casablanca;93;0;0;0;0;0;0;888000
+appartement;Missimi Living : Appartements de standing;Hay Hassani;Casablanca;74;0;0;0;0;0;0;888000
+villa;Missimi Living : Appartements de standing;Hay Hassani;Casablanca;1297;0;0;1;0;0;0;888000
+villa;Missimi Living : Appartements de standing;Hay Hassani;Casablanca;410;0;0;1;0;0;0;888000
+appartement;Missimi Living : Appartements de standing;Roches Noires;Casablanca;94;3;2;0;0;0;0;888000
+appartement;Missimi Living : Appartements de standing;Roches Noires;Casablanca;94;3;2;1;0;0;0;888000
+appartement;Missimi Office : Plateaux bureaux a Hay Hassani;Hay Hassani;Casablanca;93;0;0;0;0;0;0;735965
+appartement;Missimi Office : Plateaux bureaux a Hay Hassani;Hay Hassani;Casablanca;74;0;0;0;0;0;0;735965
+villa;Missimi Office : Plateaux bureaux a Hay Hassani;Hay Hassani;Casablanca;1297;0;0;1;0;0;0;735965
+villa;Missimi Office : Plateaux bureaux a Hay Hassani;Hay Hassani;Casablanca;410;0;0;1;0;0;0;735965
+appartement;Missimi Office : Plateaux bureaux a  Hay Hassani;Roches Noires;Casablanca;94;3;2;0;0;0;0;735965
+appartement;Missimi Office : Plateaux bureaux a  Hay Hassani;Roches Noires;Casablanca;94;3;2;1;0;0;0;735965
+appartement;Natura Living;Centre Ville;Mohammedia;93;0;0;0;0;0;0;1000000
+appartement;Natura Living;Centre Ville;Mohammedia;74;0;0;0;0;0;0;1000000
+villa;Natura Living;Centre Ville;Mohammedia;260;0;0;1;0;0;0;1000000
+villa;Natura Living;Centre Ville;Mohammedia;1297;0;0;1;0;0;0;1000000
+appartement;Natura Living;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1000000
+villa;Neuve, Quartier VIP, Incroyables Finitions;Agdal;Marrakech;410;4;4;1;0;0;0;8500000
+villa;Neuve, Quartier VIP, Incroyables Finitions;Agdal;Marrakech;410;4;4;1;0;0;0;8500000
+appartement;Nouvelle Zone Urbaine Mzamza Secteur 1;Hay Mabrouka;Settat;93;0;0;0;0;0;0;285000
+appartement;Nouvelle Zone Urbaine Mzamza Secteur 1;Hay Mabrouka;Settat;74;0;0;0;0;0;0;285000
+villa;Nouvelle Zone Urbaine Mzamza Secteur 1;Hay Mabrouka;Settat;1297;0;0;1;0;0;0;285000
+appartement;Nouvelle Zone Urbaine Mzamza Secteur 1;Roches Noires;Casablanca;94;3;2;0;0;0;0;285000
+appartement;Nouvelle Zone Urbaine Mzamza Secteur 1;Roches Noires;Casablanca;94;3;2;1;0;0;0;285000
+appartement;Nozha Ain Sebaa;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;830000
+villa;Nozha Ain Sebaa;Ain Sebaa;Casablanca;260;0;0;1;0;0;0;830000
+villa;Nozha Ain Sebaa;Ain Sebaa;Casablanca;1297;0;0;1;0;0;0;830000
+appartement;Nozha Ain Sebaa;Roches Noires;Casablanca;94;3;2;0;0;0;0;830000
+appartement;Nozha Ain Sebaa;Roches Noires;Casablanca;94;3;2;1;0;0;0;830000
+appartement;Offre exceptionnelle a  Gueliz, Marrakech;Gueliz;Marrakech;46;1;1;0;0;0;0;1452500
+appartement;Offre exceptionnelle a  Gueliz, Marrakech;Gueliz;Marrakech;46;1;1;0;0;0;0;1452500
+appartement;Opportunite a  saisir: Appartement moderne a  Gueliz;Al Hoceima;AlHoceima;170;3;1;0;0;0;0;972000
+appartement;Opportunite a  saisir: Appartement moderne a  Gueliz;Al Hoceima;AlHoceima;170;3;1;0;0;0;1;972000
+appartement;Opportunite a  saisir: Appartement moderne a  Gueliz;Les Hopitaux;Casablanca;99;3;1;0;0;0;1;972000
+appartement;Opportunite a  saisir: Appartement moderne a  Gueliz;Les Hopitaux;Casablanca;99;3;1;0;0;0;0;972000
+appartement;Opportunite a  saisir: Appartement moderne a  Gueliz;Roches Noires;Casablanca;94;3;0;0;0;0;0;972000
+villa;Perle rare;Bouskoura Ville;Bouskoura;1390;4;5;1;0;0;0;12800000
+villa;Perle rare;Bouskoura Ville;Bouskoura;1390;4;5;1;0;0;0;12800000
+appartement;Plateaux bureaux & Locaux commerciaux;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;964480
+villa;Plateaux bureaux & Locaux commerciaux;Ain Sebaa;Casablanca;260;0;0;1;0;0;0;964480
+villa;Plateaux bureaux & Locaux commerciaux;Ain Sebaa;Casablanca;1297;0;0;1;0;0;0;964480
+appartement;Plateaux bureaux & Locaux commerciaux;Roches Noires;Casablanca;94;3;2;0;0;0;0;964480
+appartement;Pole Urbain Omrane Sahel 1 - Had Soualem;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1052310
+appartement;Pole Urbain Omrane Sahel 1 - Had Soualem;Had Soualem;HadSoualem;74;0;0;0;0;0;0;1052310
+villa;Pole Urbain Omrane Sahel 1 - Had Soualem;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;1052310
+villa;Pole Urbain Omrane Sahel 1 - Had Soualem;Had Soualem;HadSoualem;410;0;0;1;0;0;0;1052310
+appartement;Pole Urbain Omrane Sahel 1 - Had Soualem;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1052310
+appartement;Pole Urbain Sahel T2 - Dernier lots a saisir !;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1984500
+appartement;Pole Urbain Sahel T2 - Dernier lots a saisir !;Had Soualem;HadSoualem;74;0;0;0;0;0;0;1984500
+villa;Pole Urbain Sahel T2 - Dernier lots a saisir !;Had Soualem;HadSoualem;1297;0;0;1;0;0;0;1984500
+villa;Pole Urbain Sahel T2 - Dernier lots a saisir !;Had Soualem;HadSoualem;410;0;0;1;0;0;0;1984500
+appartement;Pole Urbain Sahel T2 - Dernier lots a  saisir !;Roches Noires;Casablanca;94;3;2;0;0;0;0;1984500
+appartement;Pole Urbain Sahel T2 - Dernier lots a  saisir !;Roches Noires;Casablanca;94;3;2;1;0;0;0;1984500
+villa;Projet Villas a bouskoura;Bouskoura Ville;Bouskoura;330;4;4;1;0;0;0;3200000
+appartement;Relief Residence II;Gueliz;Marrakech;93;0;0;0;0;0;0;720000
+appartement;Relief Residence II;Gueliz;Marrakech;74;0;0;0;0;0;0;720000
+villa;Relief Residence II;Gueliz;Marrakech;1297;0;0;1;0;0;0;720000
+villa;Relief Residence II;Gueliz;Marrakech;139;0;0;1;0;0;0;720000
+villa;Relief Residence II;Gueliz;Marrakech;410;0;0;1;0;0;0;720000
+appartement;Relief Residence II;Roches Noires;Casablanca;94;3;2;0;0;0;0;720000
+appartement;Relief Residence II;Roches Noires;Casablanca;94;3;2;1;0;0;0;720000
+appartement;Residence Al Manar - Appartements de standing;Biranzarane;ElJadida;93;0;0;0;0;0;0;740000
+appartement;Residence Al Manar - Appartements de standing;Biranzarane;ElJadida;74;0;0;0;0;0;0;740000
+villa;Residence Al Manar - Appartements de standing;Biranzarane;ElJadida;1297;0;0;1;0;0;0;740000
+villa;Residence Al Manar - Appartements de standing;Biranzarane;ElJadida;920;0;0;1;0;0;0;740000
+appartement;Residence Al Manar - Appartements de standing;Roches Noires;Casablanca;94;3;2;0;0;0;0;740000
+appartement;Residence Al Manar - Appartements de standing;Roches Noires;Casablanca;94;3;2;1;0;0;0;740000
+appartement;Residence Al Yassamine - Derniere disponibilite;Plateau;ElJadida;93;0;0;0;0;0;0;432000
+appartement;Residence Al Yassamine - Derniere disponibilite;Plateau;ElJadida;74;0;0;0;0;0;0;432000
+villa;Residence Al Yassamine - Derniere disponibilite;Plateau;ElJadida;260;0;0;1;0;0;0;432000
+villa;Residence Al Yassamine - Derniere disponibilite;Plateau;ElJadida;1297;0;0;1;0;0;0;432000
+appartement;Residence Al Yassamine - Derniere disponibilite;Roches Noires;Casablanca;94;3;2;0;0;0;0;432000
+appartement;Residence Al Yassamine - Derniere disponibilite;Roches Noires;Casablanca;94;3;2;1;0;0;0;432000
+appartement;Residence Andaloussia City - Casablanca centre;Derb Ghalef;Casablanca;93;0;0;0;0;0;0;1400000
+appartement;Residence Andaloussia City - Casablanca centre;Derb Ghalef;Casablanca;74;0;0;0;0;0;0;1400000
+villa;Residence Andaloussia City - Casablanca centre;Derb Ghalef;Casablanca;1297;0;0;1;0;0;0;1400000
+villa;Residence Andaloussia City - Casablanca centre;Derb Ghalef;Casablanca;139;0;0;1;0;0;0;1400000
+appartement;Residence Andaloussia City - Casablanca centre;Roches Noires;Casablanca;94;3;2;0;0;0;0;1400000
+appartement;Residence Andaloussia City - Casablanca centre;Roches Noires;Casablanca;94;3;2;1;0;0;0;1400000
+villa;Residence DIAZ - Appartements haut standing;Maarif Extension;Casablanca;260;0;0;1;0;0;0;1320000
+villa;Residence DIAZ - Appartements haut standing;Maarif Extension;Casablanca;1297;0;0;1;0;0;0;1320000
+villa;Residence DIAZ - Appartements haut standing;Maarif Extension;Casablanca;1181;0;0;1;0;0;0;1320000
+appartement;Residence DIAZ - Appartements haut standing;Maarif Extension;Casablanca;93;0;0;0;0;0;0;1320000
+appartement;Residence DIAZ - Appartements haut standing;Maarif Extension;Casablanca;74;0;0;0;0;0;0;1320000
+appartement;Residence DIAZ - Appartements haut standing;Roches Noires;Casablanca;94;3;2;0;0;0;0;1320000
+appartement;Residence DIAZ - Appartements haut standing;Roches Noires;Casablanca;94;3;2;1;0;0;0;1320000
+appartement;Residence Les jasmins 2 - Boulevard Moulay Ismail;Khouribga;Khouribga;72;2;1;0;0;0;0;1280000
+appartement;Residence Les jasmins 2 - Boulevard Moulay Ismail;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1280000
+appartement;Residence Les jasmins 2 - Boulevard Moulay Ismail;Roches Noires;Casablanca;94;3;2;0;0;0;0;1280000
+appartement;Residence Les jasmins 2 - Boulevard Moulay Ismail;Roches Noires;Casablanca;93;0;0;0;0;0;0;1280000
+villa;Residence Les jasmins 2 - Boulevard Moulay Ismail;Roches Noires;Casablanca;1297;0;0;1;0;0;0;1280000
+appartement;Residence Lyna 3 chambres salon;Centre;Kenitra;60;2;2;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Martil;Martil;60;2;1;0;0;0;1;610000
+appartement;Residence Lyna 3 chambres salon;Martil;Martil;60;2;1;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Roches Noires;Casablanca;144;4;2;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Roches Noires;Casablanca;94;3;2;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Roches Noires;Casablanca;144;4;2;0;0;0;1;610000
+appartement;Residence Lyna 3 chambres salon;Sidi Hajjaj Oued Hassar;SidiHajjaj;83;3;1;0;0;0;1;610000
+appartement;Residence Lyna 3 chambres salon;Sidi Hajjaj Oued Hassar;SidiHajjaj;83;3;1;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Zenata;Zenata;140;3;3;0;0;0;0;610000
+appartement;Residence Lyna 3 chambres salon;Zenata;Zenata;140;3;3;0;0;0;0;610000
+appartement;Residence Qods - Khmiss Zmamra;Roches Noires;Casablanca;94;3;2;0;0;0;0;245000
+appartement;Residence Qods - Khmiss Zmamra;Roches Noires;Casablanca;94;3;2;1;0;0;0;245000
+appartement;Residence Qods - Khmiss Zmamra;Zemamra;Zemamra;93;0;0;0;0;0;0;245000
+appartement;Residence Qods - Khmiss Zmamra;Zemamra;Zemamra;74;0;0;0;0;0;0;245000
+villa;Residence Qods - Khmiss Zmamra;Zemamra;Zemamra;1297;0;0;1;0;0;0;245000
+villa;Residence Qods - Khmiss Zmamra;Zemamra;Zemamra;139;0;0;1;0;0;0;245000
+appartement;Residence Yasmine Temara;Centre Ville;Temara;93;0;0;0;0;0;0;1328000
+appartement;Residence Yasmine Temara;Centre Ville;Temara;74;0;0;0;0;0;0;1328000
+villa;Residence Yasmine Temara;Centre Ville;Temara;1297;0;0;1;0;0;0;1328000
+villa;Residence Yasmine Temara;Centre Ville;Temara;410;0;0;1;0;0;0;1328000
+appartement;Residence Yasmine Temara;Roches Noires;Casablanca;94;3;2;0;0;0;0;1328000
+appartement;Residence Yasmine Temara;Roches Noires;Casablanca;94;3;2;1;0;0;0;1328000
+appartement;Rio Beach Appartements;Roches Noires;Casablanca;94;3;2;0;0;0;0;930600
+appartement;Rio Beach Appartements;Sidi Rahal;SidiRahal;74;0;0;0;0;0;0;732600
+appartement;Rio Beach Appartements;Sidi Rahal;SidiRahal;93;0;0;0;0;0;0;920700
+villa;Rio Beach Appartements;Sidi Rahal;SidiRahal;410;0;0;1;0;0;0;4059000
+villa;Rio Beach Appartements;Sidi Rahal;SidiRahal;1297;0;0;1;0;0;0;12840300
+villa;Ryad d'architecte 5 suites vue Atlas;Route de l'Ourika;Marrakech;410;5;5;1;0;0;0;6573000
+villa;Ryad d'architecte 5 suites vue Atlas;Route de l'Ourika;Marrakech;410;5;5;1;0;0;0;6573000
+appartement;Shems Al Madina - Lots de terrain;Golf de Benslimane;Benslimane;93;0;0;0;0;0;0;540000
+appartement;Shems Al Madina - Lots de terrain;Golf de Benslimane;Benslimane;74;0;0;0;0;0;0;540000
+villa;Shems Al Madina - Lots de terrain;Golf de Benslimane;Benslimane;1297;0;0;1;0;0;0;540000
+appartement;Shems Al Madina - Lots de terrain;Roches Noires;Casablanca;94;3;2;0;0;0;0;540000
+appartement;SHEMS AL MADINA - LOTS DE TERRAINS R+1;Roches Noires;Casablanca;94;3;2;0;0;0;0;280000
+appartement;SHEMS AL MADINA - LOTS DE TERRAINS R+1;Route de Ouarzazate;Marrakech;93;0;0;0;0;0;0;280000
+appartement;SHEMS AL MADINA - LOTS DE TERRAINS R+1;Route de Ouarzazate;Marrakech;74;0;0;0;0;0;0;280000
+villa;SHEMS AL MADINA - LOTS DE TERRAINS R+1;Route de Ouarzazate;Marrakech;1297;0;0;1;0;0;0;280000
+villa;SHEMS AL MADINA - LOTS DE TERRAINS R+1;Route de Ouarzazate;Marrakech;410;0;0;1;0;0;0;280000
+appartement;Shems Al Madina - Lots de Villas;Golf de Benslimane;Benslimane;93;0;0;0;0;0;0;475000
+appartement;Shems Al Madina - Lots de Villas;Golf de Benslimane;Benslimane;74;0;0;0;0;0;0;475000
+villa;Shems Al Madina - Lots de Villas;Golf de Benslimane;Benslimane;260;0;0;1;0;0;0;475000
+villa;Shems Al Madina - Lots de Villas;Golf de Benslimane;Benslimane;1297;0;0;1;0;0;0;475000
+appartement;Shems Al Madina - Lots de Villas;Roches Noires;Casablanca;94;3;2;0;0;0;0;475000
+appartement;Shems Al Madina - Lots de Villas;Roches Noires;Casablanca;94;3;2;1;0;0;0;475000
+appartement;Shems Al Madina Benslimane - Moyen Standing;Golf de Benslimane;Benslimane;93;0;0;0;0;0;0;220000
+appartement;Shems Al Madina Benslimane - Moyen Standing;Golf de Benslimane;Benslimane;74;0;0;0;0;0;0;220000
+villa;Shems Al Madina Benslimane - Moyen Standing;Golf de Benslimane;Benslimane;1297;0;0;1;0;0;0;220000
+villa;Shems Al Madina Benslimane - Moyen Standing;Golf de Benslimane;Benslimane;139;0;0;1;0;0;0;220000
+appartement;Shems Al Madina Benslimane - Moyen Standing;Roches Noires;Casablanca;94;3;2;0;0;0;0;220000
+appartement;Shems Al Madina Benslimane - Moyen Standing;Roches Noires;Casablanca;94;3;2;1;0;0;0;220000
+appartement;SIYAME AL MOUSTAKBAL;Oulad Salah;OuladSalah;93;0;0;0;0;0;0;823500
+appartement;SIYAME AL MOUSTAKBAL;Oulad Salah;OuladSalah;74;0;0;0;0;0;0;823500
+villa;SIYAME AL MOUSTAKBAL;Oulad Salah;OuladSalah;260;0;0;1;0;0;0;823500
+villa;SIYAME AL MOUSTAKBAL;Oulad Salah;OuladSalah;1297;0;0;1;0;0;0;823500
+villa;SIYAME AL MOUSTAKBAL;Oulad Salah;OuladSalah;139;0;0;1;0;0;0;823500
+appartement;SIYAME AL MOUSTAKBAL;Roches Noires;Casablanca;94;3;2;0;0;0;0;823500
+appartement;SIYAME AL MOUSTAKBAL;Roches Noires;Casablanca;94;3;2;1;0;0;0;823500
+villa;Somptueuse maison a vendre a Entree Sud. 4 chambres agreable...;Entree Sud;Benslimane;325;4;2;1;0;0;0;2915000
+villa;Somptueuse maison a vendre a Entree Sud. 4 chambres agreable...;Entree Sud;Benslimane;325;4;2;1;0;0;0;2915000
+villa;Somptueuse villa a Route d'Amizmiz, Villa 4;Route Amizmiz;Marrakech;1297;4;5;1;0;0;0;13800000
+villa;Somptueuse villa a Route d'Amizmiz, Villa 4;Route Amizmiz;Marrakech;1297;4;5;1;0;0;0;13800000
+villa;Somptueuse villa a vendre a Plage rose maree. Surface de 416...;Plage rose maree;Skhirat;416;4;4;1;0;0;0;6900000
+villa;Somptueuse villa a vendre a Plage rose maree. Surface de 416...;Plage rose maree;Skhirat;416;4;4;1;0;0;0;6900000
+villa;Somptueuse villa a vendre a Route Casablanca. Surface totale...;Route Casablanca;Marrakech;250;4;4;1;0;0;0;3900000
+villa;Somptueuse villa a vendre a Route Casablanca. Surface totale...;Route Casablanca;Marrakech;250;4;4;1;0;1;0;3900000
+villa;Splendide villa a vendre a Route Casablanca. 3 chambres agre...;Route Casablanca;Marrakech;190;3;2;1;0;0;1;2500000
+villa;Splendide villa a vendre a Route Casablanca. 3 chambres agre...;Route Casablanca;Marrakech;190;3;2;1;0;0;0;2500000
+villa;Splendide villa a vendre a Route Casablanca. 4 chambres agre...;Route Casablanca;Marrakech;259;4;4;1;0;0;0;4000000
+villa;Splendide villa a vendre a Route Casablanca. 4 chambres agre...;Route Casablanca;Marrakech;259;4;4;1;0;1;0;4000000
+appartement;Studio a vendre;Gueliz;Marrakech;48;1;1;0;0;0;0;850000
+appartement;Studio a vendre;Gueliz;Marrakech;48;1;1;0;0;0;1;850000
+appartement;Studio a vendre a Nouaceur. 1 chambre;Nouaceur;Nouaceur;52;1;1;0;0;0;0;700000
+appartement;Studio a vendre a Nouaceur. 1 chambre;Nouaceur;Nouaceur;52;1;1;0;0;0;0;700000
+appartement;Studio a  vendre a  Gueliz;Al Hoceima;AlHoceima;170;3;1;0;0;0;0;972000
+appartement;Studio a  vendre a  Gueliz;Al Hoceima;AlHoceima;170;3;1;0;0;0;1;972000
+appartement;Studio a  vendre a  Gueliz;Bourmana;Fes;93;3;3;0;0;0;0;972000
+appartement;Studio a  vendre a  Gueliz;Bourmana;Fes;93;3;3;0;0;0;1;972000
+appartement;Studio a  vendre a  Mers Sultan d'une superficie de 52 m2;Roches Noires;Casablanca;94;3;0;0;0;0;0;900000
+appartement;Studio a  vendre a  Nouaceur. 1 chambre;Centre Ville;Mohammedia;87;2;1;0;0;0;0;700000
+appartement;Studio a  vendre a  Nouaceur. 1 chambre;Centre Ville;Mohammedia;87;2;1;0;0;0;0;700000
+appartement;Studio a  vendre a  Nouaceur. 1 chambre;Dar Bouazza;DarBouazza;72;2;2;0;0;0;0;700000
+appartement;Studio a  vendre a  Nouaceur. 1 chambre;Dar Bouazza;DarBouazza;72;2;2;0;0;0;1;700000
+appartement;Studio a  vendre a  Nouaceur. 1 chambre;Roches Noires;Casablanca;109;3;2;0;0;0;0;700000
+appartement;Studios a vendre - Dernieres opportunites a saisir;Riviera;Casablanca;93;0;0;0;0;0;0;950000
+appartement;Studios a vendre - Dernieres opportunites a saisir;Riviera;Casablanca;74;0;0;0;0;0;0;950000
+villa;Studios a vendre - Dernieres opportunites a saisir;Riviera;Casablanca;1297;0;0;1;0;0;0;950000
+appartement;Studios a  vendre - Dernieres opportunites a  saisir;Roches Noires;Casablanca;94;3;2;0;0;0;0;950000
+appartement;Studios a  vendre - Dernieres opportunites a  saisir;Roches Noires;Casablanca;94;3;2;1;0;0;0;950000
+appartement;Sublime studio en rez de jardin meuble a  la vente a  CFC;Sala el Jadida;Sale;89;3;2;0;0;0;0;2350000
+appartement;Sublime studio en rez de jardin meuble a  la vente a  CFC;Sala el Jadida;Sale;89;3;2;0;0;0;1;2350000
+appartement;Superbe appartement 2 faa§ades a vendre a Selouane. 4 chambre...;Selouane;Nador;113;4;2;0;1;0;0;674050
+appartement;Superbe appartement 2 faa§ades a vendre a Selouane. 4 chambre...;Selouane;Nador;113;4;2;0;0;0;0;624325
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Roches Noires;Casablanca;94;3;2;1;0;0;0;663076
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Roches Noires;Casablanca;94;3;2;0;0;0;0;663076
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Tanger City Center;Tanger;109;0;0;0;0;0;0;602225
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Tanger City Center;Tanger;93;0;0;0;0;0;0;513825
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Zenata;Zenata;89;2;2;0;0;0;0;631544
+appartement;Superbe appartement 2 faa§ades a  vendre a  Selouane. 4 chambre...;Zenata;Zenata;89;2;2;0;0;0;0;631544
+appartement;Superbe appartement a vendre a Gueliz;Gueliz;Marrakech;46;1;1;0;0;0;0;874000
+appartement;Superbe appartement a vendre a Gueliz;Gueliz;Marrakech;46;1;1;0;0;0;0;874000
+appartement;Superbe appartement a vendre a Hay Hassani. Superficie 97 m²;Oulfa;Casablanca;97;3;2;0;0;0;0;1330000
+appartement;Superbe appartement a vendre a Hay Hassani. Superficie 97 m²;Oulfa;Casablanca;97;3;2;0;0;1;0;1330000
+appartement;Superbe appartement a vendre a Khouribga. Surface totale 72...;Khouribga;Khouribga;72;2;1;0;0;0;1;500000
+appartement;Superbe appartement a vendre a Khouribga. Surface totale 72...;Khouribga;Khouribga;72;2;1;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Gueliz;Ait Melloul;AitMelloul;60;3;1;0;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Martil;Martil;60;2;1;0;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Roches Noires;Casablanca;109;3;2;0;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Roches Noires;Casablanca;94;3;0;0;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Roches Noires;Casablanca;109;3;2;1;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Roches Noires;Casablanca;94;3;0;0;0;0;1;874000
+appartement;Superbe appartement a  vendre a  Gueliz;Selouane;Nador;113;4;2;0;0;0;0;874000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Casablanca Finance City;Casablanca;84;1;2;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Gueliz;Marrakech;83;2;2;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Gueliz;Marrakech;45;1;1;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Gueliz;Marrakech;83;2;2;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Maarif Extension;Casablanca;141;3;3;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Maarif Extension;Casablanca;72;3;3;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Roches Noires;Casablanca;94;3;2;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Roches Noires;Casablanca;94;3;0;0;0;0;0;500000
+appartement;Superbe appartement a  vendre a  Khouribga. Surface totale 72...;Roches Noires;Casablanca;94;3;0;0;0;0;1;500000
+appartement;Superbe appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Superbe appartement a  vendre a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Superbe appartement a  vendre a  Roustal. Superficie 102 m². F...;Quartier du Parc;Mohammedia;102;1;1;0;0;0;0;1224000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Centre ville;Oujda;143;3;3;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Golf de Benslimane;Benslimane;109;0;0;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Golf de Benslimane;Benslimane;143;0;0;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Gueliz;Marrakech;143;1;1;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Gueliz;Marrakech;143;1;1;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Oulad Salah;OuladSalah;109;0;0;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Oulad Salah;OuladSalah;93;0;0;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Route de Ouarzazate;Marrakech;93;0;0;0;0;0;0;1290000
+appartement;Superbe appartement de 143m2 Les Quais Verts;Sidi Rahal;SidiRahal;93;0;0;0;0;0;0;1290000
+villa;Superbe Villa: securisee, calme, familiale;Ennakhil (Palmeraie);Marrakech;180;3;2;1;0;0;0;3300000
+villa;Superbe Villa: securisee, calme, familiale;Ennakhil (Palmeraie);Marrakech;180;3;2;1;0;0;0;3300000
+appartement;Tanja Balia Pool Residences;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;1134000
+appartement;Tanja Balia Pool Residences;Tanja Balia;Tanger;93;0;0;0;0;0;0;1134000
+appartement;Tanja Balia Pool Residences;Tanja Balia;Tanger;74;0;0;0;0;0;0;1134000
+villa;Tanja Balia Pool Residences;Tanja Balia;Tanger;260;0;0;1;0;0;0;1134000
+villa;Tanja Balia Pool Residences;Tanja Balia;Tanger;1297;0;0;1;0;0;0;1134000
+appartement;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Mghogha;Tanger;93;0;0;0;0;0;0;430500
+appartement;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Mghogha;Tanger;74;0;0;0;0;0;0;430500
+villa;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Mghogha;Tanger;260;0;0;1;0;0;0;430500
+villa;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Mghogha;Tanger;1297;0;0;1;0;0;0;430500
+villa;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Mghogha;Tanger;139;0;0;1;0;0;0;430500
+appartement;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Roches Noires;Casablanca;94;3;2;0;0;0;0;430500
+appartement;TANMIA - LOCAUX COMMERCIAUX A VENDRE;Roches Noires;Casablanca;94;3;2;1;0;0;0;430500
+appartement;Terre d€™Atlas - Villas & Mountains;Boulevard Med 6;Marrakech;98;0;0;0;0;0;0;2129400
+appartement;Terre d€™Atlas - Villas & Mountains;Boulevard Med 6;Marrakech;93;0;0;0;0;0;0;2129400
+appartement;Terre d€™Atlas - Villas & Mountains;Boulevard Med 6;Marrakech;74;0;0;0;0;0;0;2129400
+villa;Terre d€™Atlas - Villas & Mountains;Boulevard Med 6;Marrakech;1297;0;0;1;0;0;0;2129400
+villa;Terre d€™Atlas - Villas & Mountains;Roches Noires;Casablanca;94;3;2;0;0;0;0;2129400
+villa;Terre d€™Atlas - Villas & Mountains;Roches Noires;Casablanca;94;3;2;1;0;0;0;2129400
+appartement;TOP AFFAIRE Studio 48me 2eme Garage Box Palmier;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1200000
+appartement;TOP AFFAIRE Studio 48me 2eme Garage Box Palmier;Quartier du Parc;Mohammedia;65;1;1;0;0;0;0;1200000
+appartement;Tres Bel appartement a vendre Belvedere;Belvedere;Casablanca;91;2;2;0;0;0;1;1130000
+appartement;Tres Bel appartement a vendre Belvedere;Belvedere;Casablanca;91;2;2;0;0;0;0;1130000
+appartement;Tres Bel appartement a  vendre Belvedere;Al Kawtar;Bouznika;150;3;2;0;0;0;0;1130000
+appartement;Tres Bel appartement a  vendre Belvedere;Al Kawtar;Bouznika;150;3;2;0;1;0;0;1130000
+appartement;Tres Bel appartement a  vendre Belvedere;Roches Noires;Casablanca;94;3;2;0;0;0;0;1130000
+appartement;Tres Bel appartement a  vendre Belvedere;Roches Noires;Casablanca;94;3;2;1;0;0;0;1130000
+appartement;Tres Bel appartement a  vendre Belvedere;Zenata;Zenata;107;2;2;0;0;0;0;1130000
+appartement;Un bel appartement a  vendre a  Sidi Bouzid;Sala el Jadida;Sale;116;2;2;0;0;0;0;758000
+appartement;Utopia : Nouvelles disponibilites !;Californie;Casablanca;93;0;0;0;0;0;0;1687000
+appartement;Utopia : Nouvelles disponibilites !;Californie;Casablanca;74;0;0;0;0;0;0;1687000
+villa;Utopia : Nouvelles disponibilites !;Californie;Casablanca;1297;0;0;1;0;0;0;1687000
+appartement;Utopia : Nouvelles disponibilites !;Roches Noires;Casablanca;94;3;2;0;0;0;0;1687000
+appartement;Utopia : Nouvelles disponibilites !;Roches Noires;Casablanca;94;3;2;1;0;0;0;1687000
+appartement;Vend appartement a maamora Sala el Jadida;Sala el Jadida;Sale;76;3;2;0;0;0;0;1100000
+appartement;Vend appartement a maamora Sala el Jadida;Sala el Jadida;Sale;76;3;2;0;0;0;0;1100000
+appartement;Vend appartement a  Amerchich. 3 chambres;Palmier;Casablanca;48;1;1;0;0;0;0;1739900
+appartement;Vend appartement a  Gueliz. 2 belles chambres;Selouane;Nador;113;4;2;0;0;0;0;1347500
+appartement;Vend appartement a  Gueliz. 2 belles chambres;Selouane;Nador;113;4;2;0;1;0;0;1347500
+appartement;Vend appartement a  Nouaceur. Superficie 75 m²;Dar Bouazza;DarBouazza;72;2;2;0;0;0;1;702150
+appartement;Vend appartement a  Sala el Jadida. Surface totale 89 m²;Gueliz;Marrakech;54;1;1;0;0;0;0;955000
+appartement;Vend appartement a  Sala el Jadida. Surface totale 89 m²;Gueliz;Marrakech;54;1;1;0;0;0;0;955000
+appartement;Vend appartement a  Sala el Jadida. Surface totale 89 m²;Mesnana;Tanger;114;3;2;0;0;0;0;955000
+appartement;Vend appartement a  Sala el Jadida. Surface totale 89 m²;Mesnana;Tanger;114;3;2;0;0;0;0;955000
+appartement;Vend appartement a  Tanja Balia. Surface totale 156;Zenata;Zenata;156;2;2;0;0;0;0;1106976
+appartement;Vend appartement a  Tanja Balia. Surface totale 156;Zenata;Zenata;156;2;2;0;0;0;0;1106976
+appartement;Vend Studio a Beausejour;Beausejour;Casablanca;74;1;1;0;0;0;0;625000
+appartement;Vend Studio a Beausejour;Beausejour;Casablanca;74;1;1;0;0;0;1;625000
+appartement;Vend Studio a  Beausejour;Martil;Martil;60;2;1;0;0;0;1;625000
+appartement;Vend Studio a  Beausejour;Martil;Martil;60;2;1;0;0;0;0;625000
+appartement;Vente d'un bel appartement a Hermitage. 4 chambres. Porte...;Hermitage;Casablanca;236;4;3;0;0;0;0;2800000
+appartement;Vente d'un bel appartement a Hermitage. 4 chambres. Porte...;Hermitage;Casablanca;236;4;3;0;0;0;1;2800000
+appartement;Vente d'un bel appartement a Quartier Aerodrome. Surface de...;Quartier Aerodrome;ElJadida;65;2;1;0;0;0;0;450000
+appartement;Vente d'un bel appartement a Roches Noires. Surface totale 9...;Roches Noires;Casablanca;94;3;2;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a Roches Noires. Surface totale 9...;Roches Noires;Casablanca;94;3;2;1;0;0;0;1280000
+appartement;Vente d'un bel appartement a Tenoukchet. Surface de 98 m²;Tenoukchet;Mohammedia;98;2;2;0;0;0;0;1225000
+appartement;Vente d'un bel appartement a Tenoukchet. Surface de 98 m²;Tenoukchet;Mohammedia;98;2;2;0;0;0;1;1225000
+appartement;Vente d'un bel appartement a  Bouskoura. Surface de 76 m²;Martil;Martil;60;2;1;0;0;0;1;677000
+appartement;Vente d'un bel appartement a  Hermitage. 4 chambres. Porte...;Beausejour;Casablanca;74;1;1;0;0;0;0;2800000
+appartement;Vente d'un bel appartement a  Hermitage. 4 chambres. Porte...;Beausejour;Casablanca;74;1;1;0;0;0;1;2800000
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Ahl Loghlam (Hay Assalam);Casablanca;93;0;0;0;0;0;0;450000
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;El Menzeh;ElMenzeh;93;0;0;0;0;0;0;450000
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Maarif;Casablanca;250;3;3;0;0;0;0;3125750
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Maarif;Casablanca;250;3;3;0;0;0;1;3125750
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Maarif Extension;Casablanca;141;3;3;0;0;0;0;1762923
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Maarif Extension;Casablanca;141;3;3;0;0;0;0;1762923
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Oulfa;Casablanca;93;0;0;0;0;0;0;450000
+appartement;Vente d'un bel appartement a  Quartier Aerodrome. Surface de...;Sala el Jadida;Sale;93;0;0;0;0;0;0;450000
+appartement;Vente d'un bel appartement a  Roches Noires. 3 chambres;Ain Sebaa;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. 3 chambres;Gueliz;Marrakech;54;1;1;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. 3 chambres;Gueliz;Marrakech;109;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. 3 chambres;Had Soualem;HadSoualem;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Biranzarane;ElJadida;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Derb Ghalef;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Gueliz;Marrakech;109;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Gueliz;Marrakech;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Maarif Extension;Casablanca;109;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Maarif Extension;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Superficie 94 m²;Plateau;ElJadida;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Centre Ville;Temara;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Maarif Extension;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Roches Noires;Casablanca;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Roches Noires;Casablanca;65;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Sidi Hajjaj Oued Hassar;SidiHajjajOuedHassar;83;3;1;0;0;0;1;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Sidi Hajjaj Oued Hassar;Sidi Hajjaj Oued Hassar;83;3;1;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Sidi Rahal;SidiRahal;109;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Sidi Rahal;SidiRahal;93;0;0;0;0;0;0;1280000
+appartement;Vente d'un bel appartement a  Roches Noires. Surface totale 9...;Zemamra;Zemamra;93;0;0;0;0;0;0;1280000
+villa;Vente Privee Villa plain pied 3 Faa§ades;Route de l'Ourika;Marrakech;139;3;3;1;0;0;0;4190000
+villa;Vente Privee Villa plain pied 3 Faa§ades;Route de l'Ourika;Marrakech;139;3;3;1;0;0;0;4190000
+villa;Vente villa de luxe a Plage rose maree. Superficie 429 m². G...;Plage rose maree;Skhirat;429;4;4;1;0;0;0;1902615
+villa;Vente villa de luxe a Plage rose maree. Superficie 429 m². G...;Plage rose maree;Skhirat;429;4;4;1;0;0;0;1902615
+appartement;View Tower - Plateaux bureaux;Roches Noires;Casablanca;94;3;2;0;0;0;0;840000
+appartement;View Tower - Plateaux bureaux;Roches Noires;Casablanca;94;3;2;1;0;0;0;840000
+appartement;View Tower - Plateaux bureaux;Tanger City Center;Tanger;93;0;0;0;0;0;0;21000000
+appartement;View Tower - Plateaux bureaux;Tanger City Center;Tanger;74;0;0;0;0;0;0;21000000
+villa;View Tower - Plateaux bureaux;Tanger City Center;Tanger;260;0;0;1;0;0;0;21000000
+villa;View Tower - Plateaux bureaux;Tanger City Center;Tanger;1297;0;0;1;0;0;0;21000000
+villa;View Tower - Plateaux bureaux;Tanger City Center;Tanger;410;0;0;1;0;0;0;21000000
+villa;Villa a Achakkar vue sur mer;Achakar;Tanger;263;3;3;1;0;0;0;5500000
+villa;Villa a finir a Ghmat Vue Atlas & piscine;Route de l'Ourika;Marrakech;180;2;3;1;0;0;0;1850000
+villa;Villa a vendre;Errachidia;Errachidia;140;6;3;1;0;0;0;2400000
+villa;Villa a vendre €“ 165 m² €“ Prolongement 2 Mars;Hay Inara;Casablanca;165;6;4;1;0;0;0;2900000
+villa;Villa avec jardin et piscine vue mer et la baie de Tanger, V...;Tanger;Tanger;780;6;6;1;0;0;1;5942820
+villa;Villa avec jardin et piscine vue mer et la baie de Tanger, V...;Tanger;Tanger;780;6;6;1;0;0;0;5942820
+villa;Villa avec prestations premium;Agdal;Marrakech;380;4;5;1;0;0;0;7100000
+villa;Villa avec prestations premium;Agdal;Marrakech;380;4;5;1;0;0;0;7100000
+villa;Villa dans une residence Fermee avec piscine;Hay Targa;Marrakech;138;5;1;1;0;0;0;2800000
+villa;Villa de 1422 m2 a Californie TRES BONNE AFFAIRE;Californie;Casablanca;1422;4;4;1;0;0;0;11500000
+villa;Villa de 1422 m2 a Californie TRES BONNE AFFAIRE;Californie;Casablanca;1422;4;4;1;0;0;0;11500000
+villa;Villa de 540 m2 a EL MANAR;El Manar - El Hank;Casablanca;540;4;3;1;0;0;0;9000000
+villa;Villa de 728 m2 a Residence Fermee a Californie;Californie;Casablanca;728;4;3;1;0;0;0;9000000
+villa;Villa de 728 m2 a Residence Fermee a Californie;Californie;Casablanca;728;4;3;1;0;0;0;9000000
+villa;Villa de 961 m2 a ZOM ANFA;Anfa Superieur;Casablanca;961;4;4;1;0;0;0;17000000
+villa;Villa de 961 m2 a ZOM ANFA;Anfa Superieur;Casablanca;961;4;4;1;0;0;0;17000000
+villa;Villa de haut standing a vendre a Plage rose maree. Surface...;Plage rose maree;Skhirat;417;4;4;1;0;0;0;1849395
+villa;Villa de haut standing a vendre a Plage rose maree. Surface...;Plage rose maree;Skhirat;417;4;4;1;0;0;0;1849395
+villa;Villa de luxe a vendre a Daoudiat. 17 belles chambres. Meubl...;Daoudiat;Marrakech;550;17;6;1;0;0;0;2920500
+villa;Villa de luxe a vendre a Entree Sud. 4 grandes pieces. Terra...;Entree Sud;Benslimane;297;4;2;1;0;0;0;2850000
+villa;Villa de luxe a vendre a Entree Sud. 4 grandes pieces. Terra...;Entree Sud;Benslimane;297;4;2;1;0;0;0;2850000
+villa;Villa de luxe a vendre a Entree Sud. Surface totale 297 m²...;Entree Sud;Benslimane;297;4;2;1;0;0;0;2850000
+villa;Villa de luxe a vendre a Entree Sud. Surface totale 297 m²...;Entree Sud;Benslimane;297;4;2;1;0;0;0;2850000
+villa;Villa de luxe a vendre a Hay El Menzah. 4 chambres;Hay El Menzah;Rabat;600;4;2;1;0;0;0;5569800
+villa;Villa de luxe a vendre a Hay El Menzah. 4 chambres;Hay El Menzah;Rabat;600;4;2;1;0;0;0;5569800
+villa;Villa de Luxe et d'exception Vue sur mer;Ain Diab Extension;Casablanca;735;3;4;1;0;0;0;20500000
+villa;Villa de Luxe et d'exception Vue sur mer;Ain Diab Extension;Casablanca;735;3;4;1;0;0;0;20500000
+villa;Villa de prestige dominant la baie de Tanger;Malabata;Tanger;800;8;8;1;0;0;0;18000000
+villa;Villa d'exception a Route d'Amizmiz, Villa 13;Route Amizmiz;Marrakech;1181;4;5;1;0;0;0;11600000
+villa;Villa d'exception a Route d'Amizmiz, Villa 13;Route Amizmiz;Marrakech;1181;4;5;1;0;0;0;11600000
+villa;Villa Jumelle Semi Finie €“ 303 m²;Bir Rami Est;Kenitra;303;5;4;1;0;0;0;2400000
+villa;Villa Jumelle Semi Finie €“ 303 m²;Bir Rami Est;Kenitra;303;5;4;1;0;0;0;2400000
+villa;Villa Moderne de 1065 m2 a Californie;Californie;Casablanca;1065;4;4;1;0;0;0;17500000
+villa;Villa Moderne de 1065 m2 a Californie;Californie;Casablanca;1065;4;4;1;0;0;0;17500000
+villa;Villa premium €“ California Gold Bouskoura 4 chambr;Ville Verte;Bouskoura;400;4;5;1;0;0;0;5900000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Californie;Casablanca;140;2;2;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Californie;Casablanca;140;2;2;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Dar Bouazza;Dar Bouazza;64;2;2;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Dar Bouazza;Dar Bouazza;60;1;1;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Gueliz;Marrakech;46;1;1;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Roches Noires;Casablanca;94;3;2;0;0;0;0;1095000
+appartement;Vue piscine: APT 2 chambres, 2 SDB, cuisine, buanderie terra...;Roches Noires;Casablanca;94;3;2;1;0;0;0;1095000
+villa;Waterfront Villa moderne avec piscine et jardin a Mohammedia;Port;Mohammedia;270;3;3;1;0;0;0;1928880

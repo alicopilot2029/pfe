@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% include "includes/header.html" %}
+{% load static %}
+{% load widget_tweaks %}
+
+{% block content %}
+<div class="container mt-5" style="max-width: 500px;">
+  <h2 class="mb-4 text-center">Créer un compte</h2>
+
+  <form method="post" id="registerForm">
+    {% csrf_token %}
+
+    <div class="mb-3">
+      <label for="id_username" class="form-label">Nom d'utilisateur</label>
+      {{ form.username|add_class:"form-control" }}
+    </div>
+
+    <div class="mb-3">
+      <label for="id_email" class="form-label">Adresse Email</label>
+      {{ form.email|add_class:"form-control" }}
+    </div>
+
+    <div class="mb-3 position-relative">
+      <label for="id_password1"  class="form-label">Mot de passe</label>
+      <div class="input-group">
+        {{ form.password1|add_class:"form-control"|attr:"id:id_password1"}}
+        <span class="input-group-text">
+          <i class="fa fa-eye toggle-password" data-target="id_password1" style="cursor: pointer;"></i>
+        </span>
+      </div>
+      <small id="passwordStrength" class="form-text text-muted"></small>
+    </div>
+
+    <div class="mb-3 position-relative">
+      <label for="id_password2"  class="form-label">Confirmation du mot de passe</label>
+      <div class="input-group">
+        {{ form.password2|add_class:"form-control"|attr:"id:id_password2" }}
+        <span class="input-group-text">
+          <i class="fa fa-eye toggle-password" data-target="id_password2" style="cursor: pointer;"></i>
+        </span>
+      </div>
+    </div>
+
+    {% if form.errors %}
+    <div class="alert alert-danger">
+      {{ form.errors }}
+    </div>
+    {% endif %}
+
+    <button type="submit" class="btn btn-primary w-100">S'inscrire</button>
+  </form>
+
+  <div class="text-center mt-3">
+    Déjà inscrit ? <a href="{% url 'login' %}">Connectez-vous</a>
+  </div>
+</div>
+{% endblock %}
+
+{% block script %}
+<script>
+  // Afficher/masquer mot de passe
+  document.querySelectorAll('.toggle-password').forEach(icon => {
+    icon.addEventListener('click', () => {
+      const input = document.getElementById(icon.dataset.target);
+      if (input.type === "password") {
+        input.type = "text";
+        icon.classList.remove("fa-eye");
+        icon.classList.add("fa-eye-slash");
+      } else {
+        input.type = "password";
+        icon.classList.remove("fa-eye-slash");
+        icon.classList.add("fa-eye");
+      }
+    });
+  });
+
+  // Vérification force du mot de passe
+  const pwdField = document.getElementById("id_password1");
+  const strengthDisplay = document.getElementById("passwordStrength");
+  pwdField?.addEventListener("input", () => {
+    const val = pwdField.value;
+    let score = 0;
+    if (val.length >= 6) score++;
+    if (/[A-Z]/.test(val)) score++;
+    if (/[0-9]/.test(val)) score++;
+    if (/[^A-Za-z0-9]/.test(val)) score++;
+
+    const texts = ["Trop faible", "Faible", "Moyen", "Fort"];
+    const colors = ["#dc3545", "#fd7e14", "#ffc107", "#198754"];
+    strengthDisplay.textContent = texts[score - 1] || "";
+    strengthDisplay.style.color = colors[score - 1] || "";
+  });
+</script>
+{% endblock %}
+{% include "includes/footer.html" %}
